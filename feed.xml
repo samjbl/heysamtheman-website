@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 27 Nov 2026 23:02:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:02:42 +0000</lastBuildDate>
+    <item>
+      <title>Sub-Zero Hydration: Why Bladders Freeze &amp; the 3-Bottle Winter System (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/sub-zero-hydration-systems-insulated-bottles-vs-bladders/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/sub-zero-hydration-systems-insulated-bottles-vs-bladders/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+      <description>Why hydration bladders freeze below -8°C on winter climbs, and the reliable 3-bottle mountaineering system: 1L HDPE Nalgene upside-down physics, Forty Below &amp; OR sleeves, 500ml vacuum thermos specs, and snow-melting fuel math.</description>
+    </item>
     <item>
       <title>Walking Japan&#x27;s Shikoku 88-Temple Pilgrimage (O-Henro): Stages, Cost &amp; Gear (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/shikoku-88-temple-pilgrimage-ohenro-walking-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog-yotei.html</guid>
       <pubDate>Mon, 21 Sep 2026 08:00:00 +0000</pubDate>
       <description>Backcountry ski touring Mt. Yotei (1,898m) near Niseko in Hokkaidō: why booking a two-day guided window made the difference between a tree-line turnaround and a crater-rim ski.</description>
-    </item>
-    <item>
-      <title>Riding Vietnam by Motorbike (Ho Chi Minh to Hanoi): 40 Days on a Honda Win</title>
-      <link>https://heysamtheman.com/blog-vietnam.html</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog-vietnam.html</guid>
-      <pubDate>Mon, 21 Sep 2026 08:00:00 +0000</pubDate>
-      <description>Buying a manual Honda Win copy on Bui Vien in Ho Chi Minh City, learning clutch control the night before departure, and riding 40 days north to Hanoi and back.</description>
     </item>
   </channel>
 </rss>
