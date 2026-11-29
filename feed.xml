@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:02:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:02:41 +0000</lastBuildDate>
+    <item>
+      <title>Wadi Rum Scrambles &amp; Petra Back Door Route: Jordan Desert Trekking Guide (2026–2027)</title>
+      <link>https://heysamtheman.com/blog/wadi-rum-petra-jordan-desert-trekking-climbing-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/wadi-rum-petra-jordan-desert-trekking-climbing-guide/</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+      <description>Jordan desert trekking and scrambling guide covering Jebel Um Ad Dami (1,854m), Jebel Burdah rock bridge, Rakabat Canyon, the Little Petra to Monastery back trail, Jordan Pass pricing (70–80 JOD) and winter packing.</description>
+    </item>
     <item>
       <title>Sub-Zero Hydration: Why Bladders Freeze &amp; the 3-Bottle Winter System (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/sub-zero-hydration-systems-insulated-bottles-vs-bladders/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/tokyo-24-hour-super-sento-saunas-athletes/</guid>
       <pubDate>Sun, 08 Nov 2026 08:00:00 +0000</pubDate>
       <description>The 6 best 24-hour and late-night super sento, natural onsen, saunas and cold plunges in Tokyo (Spa LaQua, Thermae-Yu, Toyosu Manyo Club, Haneda T3, Heiwajima &amp; Spadium Japon) with yen prices, cleaning hours and tattoo policies.</description>
-    </item>
-    <item>
-      <title>Ski Touring Mt. Yotei (Hokkaidō, 1,898m): Guide Strategy, Turnaround &amp; Summit</title>
-      <link>https://heysamtheman.com/blog-yotei.html</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog-yotei.html</guid>
-      <pubDate>Mon, 21 Sep 2026 08:00:00 +0000</pubDate>
-      <description>Backcountry ski touring Mt. Yotei (1,898m) near Niseko in Hokkaidō: why booking a two-day guided window made the difference between a tree-line turnaround and a crater-rim ski.</description>
     </item>
   </channel>
 </rss>
