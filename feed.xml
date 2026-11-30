@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:02:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:03:23 +0000</lastBuildDate>
+    <item>
+      <title>Tokyo: 6 Best Ski &amp; Sidecountry Resorts by Shinkansen (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/japan-winter-ski-bullet-train-resorts-from-tokyo/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/japan-winter-ski-bullet-train-resorts-from-tokyo/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+      <description>The 6 best ski and sidecountry resorts near Tokyo by Shinkansen (Kagura, Tanigawadake Joch, Nozawa Onsen, Hakuba, Myoko Kogen &amp; GALA Yuzawa) with 2026–2027 JPY lift prices, bus links, gate rules and Ta-Q-Bin ski shipping.</description>
+    </item>
     <item>
       <title>Wadi Rum Scrambles &amp; Petra Back Door Route: Jordan Desert Trekking Guide (2026–2027)</title>
       <link>https://heysamtheman.com/blog/wadi-rum-petra-jordan-desert-trekking-climbing-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/adventure-wearables-gps-gadgets-high-altitude/</guid>
       <pubDate>Sun, 08 Nov 2026 08:00:00 +0000</pubDate>
       <description>Field-focused guide to the 7 best adventure wearables, GPS watches, satellite messengers and sub-zero gadgets for mountaineering and ski touring (Garmin Enduro 3, inReach Mini 2, Oura Ring 4, Osmo Action 5 Pro, Nitecore NB10000, Petzl Swift RL &amp; Plaud NotePin).</description>
-    </item>
-    <item>
-      <title>Tokyo: 6 Best 24-Hour Super Sento, Saunas &amp; Cold Plunges (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/tokyo-24-hour-super-sento-saunas-athletes/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/tokyo-24-hour-super-sento-saunas-athletes/</guid>
-      <pubDate>Sun, 08 Nov 2026 08:00:00 +0000</pubDate>
-      <description>The 6 best 24-hour and late-night super sento, natural onsen, saunas and cold plunges in Tokyo (Spa LaQua, Thermae-Yu, Toyosu Manyo Club, Haneda T3, Heiwajima &amp; Spadium Japon) with yen prices, cleaning hours and tattoo policies.</description>
     </item>
   </channel>
 </rss>
