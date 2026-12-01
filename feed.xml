@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:03:23 +0000</lastBuildDate>
+    <item>
+      <title>Sub-8kg Alpine Hut-to-Hut Packing List (4,000m Glacier &amp; Ridge Guide)</title>
+      <link>https://heysamtheman.com/blog/ultralight-alpine-hut-to-hut-packing-list-under-8kg/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/ultralight-alpine-hut-to-hut-packing-list-under-8kg/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Sub-8kg Alpine hut-to-hut mountaineering packing list for 4,000m glacier and ridge weeks in Chamonix and Valais: stripped 30-35L packs, 240g ice axe, hybrid crampons, crevasse rescue kit, mandatory SAC/FFCAM hut liner, cash rules and valley luggage storage.</description>
+    </item>
     <item>
       <title>Tokyo: 6 Best Ski &amp; Sidecountry Resorts by Shinkansen (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/japan-winter-ski-bullet-train-resorts-from-tokyo/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/tokyo-best-mountain-day-hikes-by-train-onsen/</guid>
       <pubDate>Sun, 08 Nov 2026 08:00:00 +0000</pubDate>
       <description>The 6 best car-free mountain day hikes from Tokyo under 2 hours by train (Jinba–Takao, Mitake–Odake, Tonodake Okura Ridge, Mt. Kawanori, Mt. Oyama &amp; Nokogiriyama), paired with trailhead natural onsen, yen fees and closure warnings.</description>
-    </item>
-    <item>
-      <title>7 Best Adventure Wearables, GPS Watches &amp; Cold-Weather Gadgets Above 4,000m (2027)</title>
-      <link>https://heysamtheman.com/blog/adventure-wearables-gps-gadgets-high-altitude/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/adventure-wearables-gps-gadgets-high-altitude/</guid>
-      <pubDate>Sun, 08 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Field-focused guide to the 7 best adventure wearables, GPS watches, satellite messengers and sub-zero gadgets for mountaineering and ski touring (Garmin Enduro 3, inReach Mini 2, Oura Ring 4, Osmo Action 5 Pro, Nitecore NB10000, Petzl Swift RL &amp; Plaud NotePin).</description>
     </item>
   </channel>
 </rss>
