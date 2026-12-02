@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 01 Dec 2026 23:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:02:38 +0000</lastBuildDate>
+    <item>
+      <title>Walking the Via Podiensis (GR65) from Le Puy-en-Velay to Santiago (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/camino-de-santiago-via-podiensis-le-puy-route-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/camino-de-santiago-via-podiensis-le-puy-route-guide/</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Practical route guide to the Via Podiensis (GR65) from Le Puy-en-Velay to Santiago de Compostela (~1,600 km): Lyon TER train access, €45–€60 French gîte demi-pension vs. Spanish albergues, Route Napoléon dates and foot care.</description>
+    </item>
     <item>
       <title>Sub-8kg Alpine Hut-to-Hut Packing List (4,000m Glacier &amp; Ridge Guide)</title>
       <link>https://heysamtheman.com/blog/ultralight-alpine-hut-to-hut-packing-list-under-8kg/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/matterhorn-vs-mont-blanc-which-climb-first/</guid>
       <pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
       <description>Matterhorn vs Mont Blanc difficulty, cost, guide ratio and progression: compare Hörnli Ridge (AD III, 1:1 ratio, CHF 1,550 guide) against Mont Blanc Goûter Route (PD+, 1:2 ratio, €2,580 package), Grand Couloir rockfall and hut rules.</description>
-    </item>
-    <item>
-      <title>Tokyo: 6 Best Mountain Day Hikes by Train with Onsen (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/tokyo-best-mountain-day-hikes-by-train-onsen/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/tokyo-best-mountain-day-hikes-by-train-onsen/</guid>
-      <pubDate>Sun, 08 Nov 2026 08:00:00 +0000</pubDate>
-      <description>The 6 best car-free mountain day hikes from Tokyo under 2 hours by train (Jinba–Takao, Mitake–Odake, Tonodake Okura Ridge, Mt. Kawanori, Mt. Oyama &amp; Nokogiriyama), paired with trailhead natural onsen, yen fees and closure warnings.</description>
     </item>
   </channel>
 </rss>
