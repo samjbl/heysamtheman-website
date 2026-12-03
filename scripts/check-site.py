@@ -110,6 +110,14 @@ def main() -> int:
                         f"{rel_name}: broken anchor href='{val}' (#{frag} missing in {target_html})"
                     )
 
+        # Voice check on generated /blog/<slug>/index.html guides: zero literal em-dashes in article body
+        if rel_name.startswith("blog/") and rel_name.endswith("/index.html"):
+            art_m = re.search(r"<main>(.*?)</main>", no_comments, flags=re.S)
+            if art_m:
+                art_body = re.sub(r"<aside class=\"author-card\".*?</aside>", "", art_m.group(1), flags=re.S)
+                if "\u2014" in art_body:
+                    errors.append(f"{rel_name}: literal em-dash ('—') found in generated guide prose")
+
     # EXIF check on published JPEGs
     exif_files = [
         str(p.relative_to(ROOT))
