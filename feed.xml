@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:05:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:04:45 +0000</lastBuildDate>
+    <item>
+      <title>Kamikochi to Karasawa &amp; Hotaka: Northern Japan Alps Route, Buses &amp; Huts (Tested Guide)</title>
+      <link>https://heysamtheman.com/blog/kamikochi-karasawa-hotaka-ridge-hiking-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/kamikochi-karasawa-hotaka-ridge-hiking-guide/</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Complete hiking guide from Kamikochi to Karasawa Cirque and Mt. Oku-Hotaka (3,190 m) in Japan&#x27;s Northern Alps: Shinjuku and Matsumoto buses, Sawando shuttle fares, Karasawa Hutte and Hotakadake Sanso bookings, tent fees and chain routes.</description>
+    </item>
     <item>
       <title>Skiing the Grande Traversée du Jura (GTJ): Route, Cost, Skis &amp; Gîtes (2026-2027 Guide)</title>
       <link>https://heysamtheman.com/blog/traversee-du-jura-nordic-backcountry-ski-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/skiing-mount-fuji-spring-climb-crater-descent-guide/</guid>
       <pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
       <description>Skiing Mt. Fuji in spring: corn snow (zarame) timing, Fujinomiya vs Fuji Subaru Line routes, 30° icy fall lines, crampon transitions, crater rim skiing and off-season permits (tozan todoke).</description>
-    </item>
-    <item>
-      <title>How to Keep Phone &amp; Action Camera Batteries Alive in Extreme Cold (2027)</title>
-      <link>https://heysamtheman.com/blog/keep-action-cameras-phones-batteries-alive-extreme-cold/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/keep-action-cameras-phones-batteries-alive-extreme-cold/</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
-      <description>How to keep phone, action camera and power bank batteries alive in extreme sub-zero cold down to -20°C and -40°C. Explains voltage sag vs drain, lithium plating hazards, silicone cables, low-temp cells and body-heat routing.</description>
     </item>
   </channel>
 </rss>
