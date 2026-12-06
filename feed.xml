@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:04:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:04:02 +0000</lastBuildDate>
+    <item>
+      <title>Avalanche Safety Kit Guide: 3-Antenna Beacons, Metal Shovels &amp; Probes (2027)</title>
+      <link>https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Avalanche safety kit guide for ski touring in Japan and the Alps: comparing Mammut Barryvox 2/S2, Ortovox Diract Voice, BCA Tracker 4 and Arva Neo BT Pro beacons, UIAA 156 metal shovels, 240 vs 300 cm probe lengths, and the 20/50 phone rule.</description>
+    </item>
     <item>
       <title>Kamikochi to Karasawa &amp; Hotaka: Northern Japan Alps Route, Buses &amp; Huts (Tested Guide)</title>
       <link>https://heysamtheman.com/blog/kamikochi-karasawa-hotaka-ridge-hiking-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/high-altitude-layering-system-4000m-to-6000m/</guid>
       <pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
       <description>A field-tested 6-layer high-altitude mountaineering clothing system from 4,000 m to 6,500 m (Brynje mesh base, R1 Air grid fleece, breathable windshell, synthetic belay jacket, Gore-Tex Pro hardshell and 800FP expedition down parka) plus the 3-glove setup.</description>
-    </item>
-    <item>
-      <title>Skiing Mt. Fuji in Spring: Corn Snow, Routes &amp; Gear (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/skiing-mount-fuji-spring-climb-crater-descent-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/skiing-mount-fuji-spring-climb-crater-descent-guide/</guid>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Skiing Mt. Fuji in spring: corn snow (zarame) timing, Fujinomiya vs Fuji Subaru Line routes, 30° icy fall lines, crampon transitions, crater rim skiing and off-season permits (tozan todoke).</description>
     </item>
   </channel>
 </rss>

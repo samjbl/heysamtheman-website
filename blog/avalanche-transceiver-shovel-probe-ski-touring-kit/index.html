@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://cloud.umami.is https://gateway.umami.is https://*.umami.is https://script.google.com https://script.googleusercontent.com https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="description" content="Avalanche safety kit guide for ski touring in Japan and the Alps: comparing Mammut Barryvox 2/S2, Ortovox Diract Voice, BCA Tracker 4 and Arva Neo BT Pro beacons, UIAA 156 metal shovels, 240 vs 300 cm probe lengths, and the 20/50 phone rule.">
+<meta name="theme-color" content="#04070c">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Sam &#127755; Wild Adventures &mdash; Guides &amp; Field Notes" href="https://heysamtheman.com/feed.xml">
+<title>Avalanche Safety Kit Guide: 3-Antenna Beacons, Metal Shovels &amp; Probes (2027) &middot; Sam &#127755; Wild Adventures</title>
+<link rel="canonical" href="https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sam &#127755; Wild Adventures">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Avalanche Safety Kit Guide: 3-Antenna Beacons, Metal Shovels &amp; Probes (2027)">
+<meta property="og:description" content="Avalanche safety kit guide for ski touring in Japan and the Alps: comparing Mammut Barryvox 2/S2, Ortovox Diract Voice, BCA Tracker 4 and Arva Neo BT Pro beacons, UIAA 156 metal shovels, 240 vs 300 cm probe lengths, and the 20/50 phone rule.">
+<meta property="og:url" content="https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/">
+<meta property="og:image" content="https://heysamtheman.com/img/og/blog-avalanche-transceiver-shovel-probe-ski-touring-kit.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ski tourers skinning up a wind-scoured snow ridge on Mt. Yotei in Hokkaido">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://heysamtheman.com/img/og/blog-avalanche-transceiver-shovel-probe-ski-touring-kit.jpg">
+<link rel="preload" href="/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/darker-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Darker Grotesque';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/darker-grotesque-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Darker Grotesque';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/darker-grotesque-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Darker Grotesque';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/darker-grotesque-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Darker Grotesque';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/darker-grotesque-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Darker Grotesque';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/darker-grotesque-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Darker Grotesque';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/darker-grotesque-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Darker Grotesque';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/darker-grotesque-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Darker Grotesque';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/darker-grotesque-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/onest-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/onest-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Onest';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/onest-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Onest';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/onest-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Onest';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<link rel="stylesheet" href="/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://heysamtheman.com/#sam",
+      "name": "Sam",
+      "alternateName": "Sam Wild Adventures",
+      "url": "https://heysamtheman.com/",
+      "image": "https://heysamtheman.com/img/og/home.jpg",
+      "description": "Tokyo-based mountaineer, ski tourer and multi-sport endurance athlete. Twenty-one self-organised expeditions across four continents since 2013.",
+      "sameAs": [
+        "https://www.instagram.com/hey_samtheman/",
+        "https://www.youtube.com/@hey_samtheman"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#article",
+      "mainEntityOfPage": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/",
+      "url": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/",
+      "headline": "Avalanche Safety Kit Guide: 3-Antenna Beacons, Metal Shovels & Probes (2027)",
+      "description": "Avalanche safety kit guide for ski touring in Japan and the Alps: comparing Mammut Barryvox 2/S2, Ortovox Diract Voice, BCA Tracker 4 and Arva Neo BT Pro beacons, UIAA 156 metal shovels, 240 vs 300 cm probe lengths, and the 20/50 phone rule.",
+      "articleSection": "Gear & Tech",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://heysamtheman.com/img/og/blog-avalanche-transceiver-shovel-probe-ski-touring-kit.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "author": {
+        "@id": "https://heysamtheman.com/#sam"
+      },
+      "publisher": {
+        "@id": "https://heysamtheman.com/#sam"
+      },
+      "isPartOf": {
+        "@id": "https://heysamtheman.com/#website"
+      },
+      "inLanguage": "en-GB",
+      "wordCount": 1653
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://heysamtheman.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides & Field Notes",
+          "item": "https://heysamtheman.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Avalanche safety kit explained: 3-antenna transceivers, metal shovels & probe lengths",
+          "item": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#list",
+      "name": "Avalanche safety kit explained: 3-antenna transceivers, metal shovels & probe lengths",
+      "numberOfItems": 6,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Mammut Barryvox 2 & Barryvox S2",
+          "url": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#mammut-barryvox-2-s2"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ortovox Diract & Diract Voice",
+          "url": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#ortovox-diract-voice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "BCA Tracker 4 & Arva Neo BT Pro",
+          "url": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#bca-tracker-4-arva-neo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "UIAA 156 Metal Shovels (Mammut Alugator, BCA Dozer & Ortovox Pro Light)",
+          "url": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#uiaa-156-metal-shovels"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "280–320 cm Avalanche Probes (BCA Stealth 300 & Mammut 280 Speed Lock)",
+          "url": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#avalanche-probes-japan-powder"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Chest Harness Carry & the 20/50 Electronics Rule",
+          "url": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#chest-harness-emi-20-50"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are all 457 kHz avalanche transceivers compatible across brands?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every modern digital and analog avalanche beacon operates on the international 457 kHz standard. A Mammut Barryvox, Ortovox Diract, BCA Tracker 4 and Arva Neo BT Pro will all locate each other cleanly. Older 2.275 kHz units are obsolete and should never be used."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I carry an avalanche beacon in my ski backpack instead of a chest harness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Carrying a transceiver inside a backpack leaves you untraceable if the pack tears off in a slide or if you drop it while digging. Wear it in its chest harness over your base layer under your jacket, or in a dedicated zipped ski-pant pocket with its safety leash clipped in."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I buy a 240 cm or 300 cm avalanche probe for Japan powder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Buy a 280 cm to 300 cm aluminium probe for Hokkaido or Honshu backcountry touring. Snowpacks regularly exceed three metres in midwinter, and angled probing or deep debris quickly eats up a 240 cm shaft for only about 90 grams of weight savings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you use lithium AAA batteries in an avalanche transceiver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check your exact manual first. The Mammut Barryvox S2 and Arva Neo BT Pro support both Alkaline and Lithium AAA cells, whereas the Barryvox 2 and BCA Tracker 4 specify Alkaline only because lithium cells hold flat voltage until sudden cutoff and skew battery gauges. Ortovox Diract units use a sealed cold-rated USB-C Li-ion battery."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://cloud.umami.is" crossorigin>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="18a70c76-4d64-4a2a-b915-c1a0404f36be"></script>
+<script defer src="/analytics.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m2.5 7 9.5 6.2L21.5 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M6.5 17.5 17.5 6.5M9 6.5h8.5V15"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M9 5 3.5 10.5 9 16"/><path d="M3.5 10.5h11.5a5.5 5.5 0 0 1 5.5 5.5v3"/></symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M3 8.5h13.5v6a5.5 5.5 0 0 1-5.5 5.5H8.5A5.5 5.5 0 0 1 3 14.5v-6Z"/><path d="M16.5 10.5h2.2a2.6 2.6 0 0 1 0 5.2h-2.2"/><path d="M6.5 2.5v2.6M10 2.5v2.6M13.5 2.5v2.6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></symbol>
+  <symbol id="i-handshake" viewBox="0 0 24 24"><path d="M2.5 9.5 7 6h4l2.5 2.5L11 11 8.5 9"/><path d="M21.5 9.5 17 6h-3l-3.5 5 3 3 2-2 3 3"/><path d="M2.5 9.5V15l4 3.5M21.5 9.5V15l-4 3.5"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.5 6.5h.01M3.5 12h.01M3.5 17.5h.01"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2.5h8l4.5 4.5v14.5H6Z"/><path d="M14 2.5V7h4.5M9 12.5h6M9 16.5h6"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5"/><rect x="13.5" y="3" width="7.5" height="7.5"/><rect x="3" y="13.5" width="7.5" height="7.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20c0-3.6 2.9-5.6 6.5-5.6s6.5 2 6.5 5.6"/><path d="M16.5 5.2a3.4 3.4 0 0 1 0 6.6M17.5 14.8c2.5.5 4 2.3 4 5.2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.9l-5.3 2.8 1.1-5.9-4.3-4.1 5.9-.8Z"/></symbol>
+</defs></svg>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="/index.html"><span>Sam</span> <span class="nav__logo-mark">&#127755;</span> <span class="nav__logo-rest">Wild Adventures</span></a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="/partner.html">Partner with me</a>
+    <a href="/expeditions.html">Expeditions</a>
+    <a href="/blog.html" class="is-active">Blog</a>
+    <a href="/links.html">Links</a>
+    <a href="/about.html">My story</a>
+    <a href="/dreams.html">My life dreams</a>
+  </nav>
+  <div class="nav__right">
+    <a class="nav__cta" href="/index.html#contact"><svg class="ic ic--sm"><use href="#i-mail"/></svg>Contact me</a>
+    <button class="nav__toggle" id="menuBtn" aria-expanded="false" aria-controls="menu">
+      <svg class="ic ic--sm" id="menuIcon"><use href="#i-menu"/></svg><span id="menuLabel">Menu</span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" data-open="false">
+  <a href="/partner.html"><svg class="ic"><use href="#i-handshake"/></svg>Partner with me</a>
+  <a href="/expeditions.html"><svg class="ic"><use href="#i-list"/></svg>Expeditions</a>
+  <a href="/blog.html"><svg class="ic"><use href="#i-doc"/></svg>Blog</a>
+  <a href="/links.html"><svg class="ic"><use href="#i-grid"/></svg>Links</a>
+  <a href="/about.html"><svg class="ic"><use href="#i-users"/></svg>My story</a>
+  <a href="/dreams.html"><svg class="ic"><use href="#i-star"/></svg>My life dreams</a>
+  <a href="/index.html#contact"><svg class="ic"><use href="#i-mail"/></svg>Contact me</a>
+</div>
+
+<main>
+<section class="shell pagehead">
+  <a class="backlink" href="/blog.html"><svg class="ic ic--sm"><use href="#i-back"/></svg>Guides &amp; field notes</a>
+  <div class="meta-row">
+    <a class="cat-tag" href="/blog.html#gear-tech">Gear &amp; Tech</a>
+    <span>Updated 7 Dec 2026</span>
+    <span>&middot;</span>
+    <span>8 min read</span>
+  </div>
+  <h1>Avalanche safety kit explained: 3-antenna transceivers, metal shovels &amp; probe lengths</h1>
+  <p class="lede">Stepping outside resort ropes in Hokkaido or skiing spring couloirs on Mt. Fuji means carrying three pieces of kit that work as one system. Here is how 3-antenna 457 kHz beacons, UIAA 156 metal shovels and 240–300 cm probes compare in real winter conditions.</p>
+</section>
+
+<article class="shell article">
+  <figure class="guide-hero">
+    <picture><source type="image/avif" srcset="/img/web/gphotos/avalanche-transceiver-shovel-probe-ski-touring-kit.avif"><img src="/img/web/gphotos/avalanche-transceiver-shovel-probe-ski-touring-kit.jpg" width="1600" height="900" alt="Ski tourers skinning up a wind-scoured snow ridge on Mt. Yotei in Hokkaido" fetchpriority="high"></picture>
+    <figcaption>Skinning above the tree line on Mt. Yotei, Hokkaido (February 2026). Every rider on the slope carries a 457 kHz beacon, metal shovel and long probe.</figcaption>
+  </figure>
+
+  <div class="facts"><div><b>Beacon frequency</b><span>457 kHz (3 digital antennas)</span></div><div><b>Shovel standard</b><span>UIAA 156 hardened aluminium</span></div><div><b>Probe length</b><span>240 cm min (300 cm in Japan)</span></div><div><b>Phone clearance</b><span>20 cm send / 50 cm search</span></div></div>
+  <div class="toc"><b>In this guide</b><ol><li><a href="#mammut-barryvox-2-s2">Mammut Barryvox 2 &amp; Barryvox S2</a></li><li><a href="#ortovox-diract-voice">Ortovox Diract &amp; Diract Voice</a></li><li><a href="#bca-tracker-4-arva-neo">BCA Tracker 4 &amp; Arva Neo BT Pro</a></li><li><a href="#uiaa-156-metal-shovels">UIAA 156 Metal Shovels (Mammut Alugator, BCA Dozer &amp; Ortovox Pro Light)</a></li><li><a href="#avalanche-probes-japan-powder">280–320 cm Avalanche Probes (BCA Stealth 300 &amp; Mammut 280 Speed Lock)</a></li><li><a href="#chest-harness-emi-20-50">Chest Harness Carry &amp; the 20/50 Electronics Rule</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></div>
+  <p>Skiing powder in Niseko or skinning up Mt. Yotei in February turns fast when you leave the groomed runs. An airbag pack gets all the attention in ski shops, yet it is only a bonus layer. Your real rescue kit is still the three basics: a 3-antenna transceiver, a metal shovel and an avalanche probe.</p>
+<p>Each tool solves one job that the other two cannot touch. The beacon gets you within a couple of metres. The probe tells you the exact spot and depth before you dig. Then the shovel moves heavy snow fast, because <strong>avalanche debris sets almost as hard as concrete</strong> within seconds after it stops sliding.</p>
+<p>Before I pack for Hokkaido in winter or spring lines on Mt. Fuji, I check those three items plus how I wear them. Below is what separates solid current gear from weak compromises.</p>
+  <div class="quick-wrap">
+  <div class="quick-cap">At a glance: avalanche transceivers, UIAA 156 shovels and probes compared</div>
+  <table class="quick-table"><thead><tr><th>Model or Kit</th><th>Type</th><th>Weight</th><th>Key Spec</th><th>Approx. Price &amp; Caveat</th></tr></thead><tbody><tr><td><strong>1. Mammut Barryvox 2 / S2</strong></td><td>3-antenna beacon</td><td>180 g (incl. 2× AAA)</td><td>70 m search strip width</td><td>¥51,000 / €330–€500; check early 2024–2025 switch recall</td></tr><tr><td><strong>2. Ortovox Diract / Voice</strong></td><td>3-antenna beacon</td><td>210 g (+80 g harness)</td><td>50 m strip, USB-C Li-ion</td><td>¥55,000–¥68,000 / $370–$450; shorter 50 m range</td></tr><tr><td><strong>3. BCA Tracker 4 &amp; Arva Neo BT Pro</strong></td><td>3-antenna beacon</td><td>214–215 g</td><td>55 m (BCA) / 80 m (Arva)</td><td>$400–$450 / ¥60,000; Tracker 4 uses Alkaline only</td></tr><tr><td><strong>4. UIAA 156 Aluminium Shovels</strong></td><td>Metal shovel</td><td>400–545 g</td><td>6061/7075 Al, min 500 cm²</td><td>$65–$110; never carry a plastic blade</td></tr><tr><td><strong>5. BCA Stealth 300 &amp; Mammut 280</strong></td><td>Avalanche probe</td><td>280–360 g</td><td>280–300 cm (43–45 cm folded)</td><td>¥13,200–¥19,800 / $80–$140; skip 240 cm in deep Japan snow</td></tr><tr><td><strong>6. Chest Harness &amp; 20/50 Rule</strong></td><td>Carry system</td><td>80–120 g harness</td><td>20 cm send / 50 cm search</td><td>Keep phones &amp; heated gloves far from your beacon</td></tr></tbody></table>
+</div>
+  <section class="pick-card" id="mammut-barryvox-2-s2">
+  <div class="pick-head"><span class="pick-num">01</span><span class="pick-kicker">Best all-round 457 kHz beacons</span></div>
+  <h2>1. Mammut Barryvox 2 &amp; Barryvox S2</h2>
+  
+  <div class="pick-specs"><div><b>Range &amp; antennas</b><span>70 m digital search strip width · 3 antennas (457 kHz)</span></div><div><b>Weight &amp; power</b><span>180 g incl. 2× AAA batteries (Alkaline on 2; Alkaline/Lithium on S2)</span></div><div><b>Approx. price</b><span>~¥51,000 / €330–€355 (Barryvox 2); €500 / $600 (S2)</span></div><div><b>Watch out for</b><span>Verify serial numbers on early 2024–2025 units recalled for switch checks</span></div></div>
+  <p>Mammut shaved the old Barryvox body down by nearly a third while dropping from three AAA cells to two. Both the standard Barryvox 2 and the pro-oriented S2 weigh 180 grams with batteries inside. They fit flat against your ribs under a shell without bouncing when you ski.</p>
+<p>I like the wide <strong>70-metre search strip width</strong> because it cuts your zig-zag passes across a big open bowl like Mt. Yotei. The S2 adds a sharp 2.3-inch Memory-in-Pixel screen that stays easy to read through polarised sunglasses, plus an analog mode and Lithium AAA support. Keep in mind that voice guidance is disabled in several countries due to patent rules, and check Mammut's recall lookup if you buy an early batch secondhand.</p>
+  <div class="pick-verdict"><b>Bottom line</b>The lightest, widest-range benchmark for recreational touring (Barryvox 2) or guides and deep multi-burial drills (S2).</div>
+</section><section class="pick-card" id="ortovox-diract-voice">
+  <div class="pick-head"><span class="pick-num">02</span><span class="pick-kicker">Best intuitive display &amp; cold-rated USB-C battery</span></div>
+  <h2>2. Ortovox Diract &amp; Diract Voice</h2>
+  
+  <div class="pick-specs"><div><b>Range &amp; antennas</b><span>50 m search strip width · 3 antennas with Smart-Antenna switch</span></div><div><b>Weight &amp; power</b><span>210 g (+80 g harness with RECCO) · Built-in -20°C Li-ion via USB-C</span></div><div><b>Approx. price</b><span>~¥55,000–¥68,000 / €350–€430 / $370–$450</span></div><div><b>Watch out for</b><span>Shorter 50 m strip width than Mammut or Arva; must charge before trips</span></div></div>
+  <p>Most people freeze for a few seconds when a real burial happens, and small arrows on a tiny screen are easy to misread in wind. Ortovox built the Diract Voice to talk you through the search with short spoken prompts. You can keep your eyes on the snow surface while moving.</p>
+<p>Its built-in lithium-ion battery charges over USB-C and is rated down to -20°C, so you stop throwing away half-used AAA packs every spring. <strong>The trade-off is a 50-metre strip width</strong>, which is narrower than Mammut's 70 metres or Arva's 80 metres. You also have to charge it the night before you fly, because you cannot drop spare AAA cells in at the trailhead.</p>
+  <div class="pick-verdict"><b>Bottom line</b>Great if you value calm, idiot-proof navigation and USB-C charging over maximum search range.</div>
+</section><section class="pick-card" id="bca-tracker-4-arva-neo">
+  <div class="pick-head"><span class="pick-num">03</span><span class="pick-kicker">Fastest LED readout vs. widest 80 m range</span></div>
+  <h2>3. BCA Tracker 4 &amp; Arva Neo BT Pro</h2>
+  
+  <div class="pick-specs"><div><b>Range &amp; antennas</b><span>55 m strip (Tracker 4) vs 80 m digital / 90 m analog (Neo BT Pro)</span></div><div><b>Weight &amp; power</b><span>215 g + 3× AAA Alkaline (Tracker 4); 214 g incl. 3× AAA (Arva)</span></div><div><b>Approx. price</b><span>~¥60,000 / $400–$450 (BCA); ~€375 / $430–$450 (Arva)</span></div><div><b>Watch out for</b><span>Check recall status closely if buying older BD Recon LT or Pieps Pro IPS used</span></div></div>
+  <p>Guides in North America and Hokkaido still lean hard on the BCA Tracker 4. Its rubberised case shrugs off drops, and the bright red LED numbers update almost instantly as you swing the unit over a burial. There are no confusing menus when your heart rate sits at 170.</p>
+<p>If you tour big open terrain in the Alps, the <strong>Arva Neo BT Pro pushes digital search width to 80 metres</strong> while weighing 214 grams with batteries. One safety note when shopping the wider market: both the Black Diamond Recon LT (2025 switch corrosion recall) and early Pieps Pro IPS batches (2023–2024 battery contact recall) saw recalls. Always verify serial numbers before touching used beacons.</p>
+  <div class="pick-verdict"><b>Bottom line</b>Pick the Tracker 4 for speed and simplicity in cold gloves, or the Neo BT Pro if you want maximum range across wide bowls.</div>
+</section><section class="pick-card" id="uiaa-156-metal-shovels">
+  <div class="pick-head"><span class="pick-num">04</span><span class="pick-kicker">Why plastic blades snap in avalanche debris</span></div>
+  <h2>4. UIAA 156 Metal Shovels (Mammut Alugator, BCA Dozer &amp; Ortovox Pro Light)</h2>
+  
+  <div class="pick-specs"><div><b>Standard &amp; alloy</b><span>UIAA 156 certified · Hardened 6061-T6 or 7075 aluminium</span></div><div><b>Blade &amp; length</b><span>Min 500 cm² blade area · Min 75 cm assembled length</span></div><div><b>Weight &amp; price</b><span>400 g (Alugator Ultra) to 545 g (Dozer 1T) · ~$65–$110</span></div><div><b>Watch out for</b><span>Avoid plastic blades and fixed shafts that fail to fit inside 25L packs</span></div></div>
+  <p>When an avalanche stops, friction melts snow crystals slightly and they refreeze almost immediately. Digging a victim out is not like clearing fluffy powder off a car. You are chopping dense blocks with a 20-minute survival window ticking down.</p>
+<p>That is why <strong>UIAA 156 certification</strong> exists. It forces blades to measure at least 500 cm², shafts to reach 75 cm extended, and the joint to hold under heavy bending loads without snapping. Good options include the 400-gram Mammut Alugator Ultra, the 440-gram Ortovox Pro Light, and the 545-gram BCA Dozer 1T. Pick a telescoping T-grip or D-grip shaft that fits flat inside your pack's safety pocket.</p>
+  <div class="pick-verdict"><b>Bottom line</b>Buy a UIAA 156 hardened aluminium telescoping shovel between 430 g and 550 g, and throw any plastic blade in the bin.</div>
+</section><section class="pick-card" id="avalanche-probes-japan-powder">
+  <div class="pick-head"><span class="pick-num">05</span><span class="pick-kicker">Why 240 cm falls short in deep Hokkaido snow</span></div>
+  <h2>5. 280–320 cm Avalanche Probes (BCA Stealth 300 &amp; Mammut 280 Speed Lock)</h2>
+  <figure><picture><source type="image/avif" srcset="/img/web/gphotos/avalanche-transceiver-shovel-probe-ski-touring-kit-pick1.avif"><img src="/img/web/gphotos/avalanche-transceiver-shovel-probe-ski-touring-kit-pick1.jpg" width="1600" height="1205" alt="Ski tourers skinning through deep Hokkaido snow in a birch forest on Mt. Yotei" loading="lazy"></picture><figcaption>Birch trees on Mt. Yotei in February 2026. When snowpacks stack past three metres in Hokkaido, a 240 cm probe runs out of reach fast.</figcaption></figure>
+  <div class="pick-specs"><div><b>Length &amp; fold</b><span>280–300 cm extended · 43–45 cm collapsed inside pack sleeve</span></div><div><b>Weight &amp; build</b><span>280–290 g (Carbon) or 310–360 g (Aluminium) vs 235 g for 240 cm</span></div><div><b>Approx. price</b><span>¥13,200–¥19,800 / $80–$140 USD</span></div><div><b>Watch out for</b><span>Ultralight 240 cm alloy or carbon shafts flex off-line in crusty debris</span></div></div>
+  <p>A 240-centimetre probe looks great on a kitchen scale at 235 grams. It also works fine in shallow spring snow in Europe. In January and February across Niseko, Hakuba or Mt. Yotei, total snowpack easily passes three metres, and burial debris piles up deeper than that.</p>
+<p>I pack a <strong>280 cm to 300 cm aluminium probe</strong> like the BCA Stealth 300 (~330–360 g) or Mammut Probe 280 Speed Lock (~310 g). Those extra 40 to 60 centimetres only cost around 80 to 100 grams in your pack, yet they keep you from bending over double in a probe line. Rigid aluminium also punches straighter through icy avalanche layers than ultra-thin carbon tubes.</p>
+  <div class="pick-verdict"><b>Bottom line</b>Go 280 cm to 300 cm in aluminium if you ski Japan or deep maritime snowpacks, and save 240 cm strictly for thin spring alpine tours.</div>
+</section><section class="pick-card" id="chest-harness-emi-20-50">
+  <div class="pick-head"><span class="pick-num">06</span><span class="pick-kicker">How phones &amp; heated gloves scramble signals</span></div>
+  <h2>6. Chest Harness Carry &amp; the 20/50 Electronics Rule</h2>
+  
+  <div class="pick-specs"><div><b>Carry rule</b><span>Worn in chest harness under outer shell or zipped tethered thigh pocket</span></div><div><b>Transmit clearance</b><span>Minimum 20 cm from phones, GPS watches, cameras &amp; radios</span></div><div><b>Search clearance</b><span>Minimum 50 cm from all electronics while searching</span></div><div><b>Watch out for</b><span>Never stow a beacon loose inside your ski backpack</span></div></div>
+  <p>Putting your beacon inside your backpack defeats the point of wearing one, because a slide can rip a pack straight off your shoulders. Wear it in its chest harness over your base layer and under your midlayer or jacket, or inside a dedicated zipped thigh pocket clipped to a tether.</p>
+<p>Watch where your electronics sit too. Smartphones, action cameras, GPS watches, radios and heated gloves leak electromagnetic noise on 457 kHz that cuts search range or creates false numbers. Follow the <strong>20/50 rule</strong>: keep electronics at least 20 cm away while transmitting, and 50 cm away from your searching hand during a rescue.</p>
+  <div class="pick-verdict"><b>Bottom line</b>Keep your phone in a lower trouser pocket opposite your beacon, and hold your searching arm out away from your chest and watch.</div>
+</section>
+  <p>Before your first tour each season, put fresh alkaline batteries in your beacon, meet two friends in a clear park with gloves on, and run a timed burial drill. Ten minutes checking how fast you assemble your probe and dig with your shovel matters far more than shaving 50 grams off a spec sheet.</p>
+  <section class="faq-sec" id="faq"><h2>Frequently asked questions</h2><details class="faq-item" open><summary>Are all 457 kHz avalanche transceivers compatible across brands?</summary><div class="faq-ans"><p>Yes. Every modern digital and analog avalanche beacon operates on the international 457 kHz standard. A Mammut Barryvox, Ortovox Diract, BCA Tracker 4 and Arva Neo BT Pro will all locate each other cleanly. Older 2.275 kHz units are obsolete and should never be used.</p></div></details><details class="faq-item"><summary>Can I carry an avalanche beacon in my ski backpack instead of a chest harness?</summary><div class="faq-ans"><p>No. Carrying a transceiver inside a backpack leaves you untraceable if the pack tears off in a slide or if you drop it while digging. Wear it in its chest harness over your base layer under your jacket, or in a dedicated zipped ski-pant pocket with its safety leash clipped in.</p></div></details><details class="faq-item"><summary>Should I buy a 240 cm or 300 cm avalanche probe for Japan powder?</summary><div class="faq-ans"><p>Buy a 280 cm to 300 cm aluminium probe for Hokkaido or Honshu backcountry touring. Snowpacks regularly exceed three metres in midwinter, and angled probing or deep debris quickly eats up a 240 cm shaft for only about 90 grams of weight savings.</p></div></details><details class="faq-item"><summary>Can you use lithium AAA batteries in an avalanche transceiver?</summary><div class="faq-ans"><p>Check your exact manual first. The Mammut Barryvox S2 and Arva Neo BT Pro support both Alkaline and Lithium AAA cells, whereas the Barryvox 2 and BCA Tracker 4 specify Alkaline only because lithium cells hold flat voltage until sudden cutoff and skew battery gauges. Ortovox Diract units use a sealed cold-rated USB-C Li-ion battery.</p></div></details></section>
+  <aside class="author-card" aria-label="About the author">
+  <div class="author-card__pic"><picture><source type="image/avif" srcset="/img/frost-360.avif"><img class="author-card__img" src="/img/frost-360.jpg" width="360" height="478" alt="Sam in a down hood at high altitude" loading="lazy"></picture></div>
+  <div>
+    <div class="author-card__k">Written by</div>
+    <div class="author-card__n">Sam &middot; Wild Adventures</div>
+    <p class="author-card__p">Tokyo-based mountaineer, backcountry skier and endurance athlete. Twenty-one self-organised expeditions across four continents since 2013 &mdash; including the Matterhorn, Mont Blanc, Kilimanjaro, Aconcagua (6,500&nbsp;m) and Hokkaid&#333;.</p>
+    <div class="author-card__links">
+      <a href="/expeditions.html">All 21 expeditions &rarr;</a>
+      <a href="/partner.html">Brand partnerships &rarr;</a>
+      <a href="https://www.instagram.com/hey_samtheman/" target="_blank" rel="noopener">@hey_samtheman &rarr;</a>
+    </div>
+  </div>
+</aside>
+
+  <div class="artnav">
+    <a class="btn btn--ghost" href="/blog.html"><svg class="ic ic--sm"><use href="#i-back"/></svg>All guides &amp; field notes</a>
+    <a class="btn btn--solid" href="/partner.html">Partner with me<svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+  </div>
+</article>
+
+<section class="related-sec" aria-label="Related guides and field notes">
+  <div class="related-head">
+    <h2>Keep reading</h2>
+    <a href="/blog.html">All guides &amp; field notes &rarr;</a>
+  </div>
+  <div class="related-grid">
+<a class="post" href="/blog/hokkaido-backcountry-ski-touring-niseko-yotei-guide/" data-cats="japan-outdoors">
+  <div class="post__media"><span class="post__badge">Japan Outdoors</span><picture><source type="image/avif" srcset="/img/web/yotei/img-6984.avif"><img src="/img/web/yotei/img-6984.jpg" width="1600" height="1200" alt="Five ski tourers skinning deep powder above the winter tree line on Mt. Yotei with the Niseko valley spread out below" loading="lazy"></picture></div>
+  <div class="post__body">
+    <span class="post__meta">14 Nov 2026 &middot; 10 min read</span>
+    <h2 class="post__t">Hokkaidō backcountry ski touring: 6 rules for Niseko &amp; Mt. Yotei</h2>
+    <p class="post__x">Practical guide to backcountry ski touring in Niseko and Mt. Yotei (1,898 m): official Niseko Rules, booking a two-day guide window, January storms vs. February stability, flying avalanche airbags through Haneda, and skinning layers.</p>
+    <span class="post__go">Read<svg class="ic ic--sm"><use href="#i-arrow"/></svg></span>
+  </div>
+</a>
+<a class="post" href="/blog/flying-with-ski-touring-avalanche-airbag-crampons-iata/" data-cats="gear-tech japan-outdoors">
+  <div class="post__media"><span class="post__badge">Gear &amp; Tech</span><picture><source type="image/avif" srcset="/img/web/niseko/al-07265-2.avif"><img src="/img/web/niseko/al-07265-2.jpg" width="1600" height="1067" alt="Winter backcountry ski tracks winding through deep powder in the Hokkaido mountains near Niseko" loading="lazy"></picture></div>
+  <div class="post__body">
+    <span class="post__meta">26 Nov 2026 &middot; 9 min read</span>
+    <h2 class="post__t">Flying with an avalanche airbag, ice axes &amp; lithium gear: IATA &amp; Japan airport rules</h2>
+    <p class="post__x">A practical guide to flying with avalanche airbags (Alpride E2, Ortovox LiTRIC, JetForce Pro, Mammut/BCA cylinders), ice axes, crampons and power banks through IATA, TSA, JAL and ANA checkpoints.</p>
+    <span class="post__go">Read<svg class="ic ic--sm"><use href="#i-arrow"/></svg></span>
+  </div>
+</a>
+<a class="post" href="/blog-yotei.html" data-cats="japan-outdoors field-notes">
+  <div class="post__media"><span class="post__badge">Japan Outdoors</span><picture><source type="image/avif" srcset="/img/web/yotei/img-6984-900.avif"><img src="/img/web/yotei/img-6984-900.jpg" width="1600" height="1200" alt="Five skiers above the tree line on Mt. Yotei with the Niseko valley below" loading="lazy"></picture></div>
+  <div class="post__body">
+    <span class="post__meta">21 Sep 2026 &middot; 6 min read</span>
+    <h2 class="post__t">Two days on Mt. Yotei: one turnaround, one summit</h2>
+    <p class="post__x">We booked a guide for two days because we were not confident about the first one. We were right. That decision is the only reason this post has a summit in it.</p>
+    <span class="post__go">Read<svg class="ic ic--sm"><use href="#i-arrow"/></svg></span>
+  </div>
+</a>
+  </div>
+</section>
+</main>
+
+<footer class="shell foot">
+  <span>&copy; 2026 Sam &#127755; Wild Adventures &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/feed.xml">RSS</a></span>
+  <a href="https://ko-fi.com/heysamtheman" target="_blank" rel="noopener"><svg class="ic ic--sm"><use href="#i-coffee"/></svg>Buy me a coffee</a>
+  <p class="foot__disc">Personal expedition &amp; creator site &mdash; all views, trips and partnerships are my own and independent of my employer.</p>
+</footer>
+<script>
+(function(){
+  var n=document.getElementById('nav');
+  var f=function(){
+    var y=window.pageYOffset||document.documentElement.scrollTop||document.body.scrollTop||0;
+    n.classList.toggle('is-stuck',y>24);
+  };
+  addEventListener('scroll',f,{passive:true});f();
+  var btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+  if(btn&&menu){
+    var ic=document.getElementById('menuIcon'),lb=document.getElementById('menuLabel');
+    var set=function(open){
+      menu.dataset.open=open?'true':'false';
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      if(ic)ic.innerHTML='<use href="'+(open?'#i-close':'#i-menu')+'"/>';
+      if(lb)lb.textContent=open?'Close':'Menu';
+      document.body.style.overflow=open?'hidden':'';
+    };
+    btn.addEventListener('click',function(){set(menu.dataset.open!=='true')});
+    menu.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+    addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.dataset.open==='true')set(false)});
+  }
+})();
+</script>
+</body>
+</html>
