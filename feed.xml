@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:04:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:29:43 +0000</lastBuildDate>
+    <item>
+      <title>First 4,000m Alpine Peaks: Weissmies vs. Üssers Barrhorn &amp; Breithorn (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/weissmies-ussers-barrhorn-first-4000m-alps-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/weissmies-ussers-barrhorn-first-4000m-alps-guide/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Route, cable car, SAC hut and guide fee breakdown for Üssers Barrhorn (3,610 m), Weissmies (4,017 m via Hohsaas), Breithorn West Summit and the Breithorn Traverse (4,164 m) in Valais, Switzerland.</description>
+    </item>
     <item>
       <title>Avalanche Safety Kit Guide: 3-Antenna Beacons, Metal Shovels &amp; Probes (2027)</title>
       <link>https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/hokkaido-backcountry-ski-touring-niseko-yotei-guide/</guid>
       <pubDate>Sat, 14 Nov 2026 08:00:00 +0000</pubDate>
       <description>Complete guide to Hokkaidō backcountry ski touring in Niseko and Mt. Yotei (1,898 m): official Niseko gate rules, guide booking strategies, flying avalanche airbags on JAL and ANA, January vs February timing, and uphill layering.</description>
-    </item>
-    <item>
-      <title>High-Altitude Mountaineering Layering System: 4,000m to 6,500m (Tested Guide)</title>
-      <link>https://heysamtheman.com/blog/high-altitude-layering-system-4000m-to-6000m/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/high-altitude-layering-system-4000m-to-6000m/</guid>
-      <pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
-      <description>A field-tested 6-layer high-altitude mountaineering clothing system from 4,000 m to 6,500 m (Brynje mesh base, R1 Air grid fleece, breathable windshell, synthetic belay jacket, Gore-Tex Pro hardshell and 800FP expedition down parka) plus the 3-glove setup.</description>
     </item>
   </channel>
 </rss>
