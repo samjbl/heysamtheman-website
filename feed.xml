@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:29:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:10:56 +0000</lastBuildDate>
+    <item>
+      <title>Tokyo Trail Running Routes &amp; Races: Takao to Okutama (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/tokyo-trail-running-races-mt-takao-okutama-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/tokyo-trail-running-races-mt-takao-okutama-guide/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Tokyo trail running routes and race calendar from Mt. Takao to Okutama: Jinba-Takao ridge, Minami-Takao Seven Peaks, Mitake-Hinode, Ome-Takamizu, Hasetsune 30K and the 71.5 km Hasetsune Cup.</description>
+    </item>
     <item>
       <title>First 4,000m Alpine Peaks: Weissmies vs. Üssers Barrhorn &amp; Breithorn (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/weissmies-ussers-barrhorn-first-4000m-alps-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/kilimanjaro-vs-aconcagua-high-altitude-comparison/</guid>
       <pubDate>Sun, 15 Nov 2026 08:00:00 +0000</pubDate>
       <description>Kilimanjaro vs Aconcagua compared: summit altitude (5,895m vs 6,961m), sleep camps, load carries, double boots, Viento Blanco winds, success rates, permit fees and gear requirements.</description>
-    </item>
-    <item>
-      <title>Hokkaidō Backcountry Ski Touring: Niseko &amp; Mt. Yotei Guide (2026–2027)</title>
-      <link>https://heysamtheman.com/blog/hokkaido-backcountry-ski-touring-niseko-yotei-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/hokkaido-backcountry-ski-touring-niseko-yotei-guide/</guid>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Complete guide to Hokkaidō backcountry ski touring in Niseko and Mt. Yotei (1,898 m): official Niseko gate rules, guide booking strategies, flying avalanche airbags on JAL and ANA, January vs February timing, and uphill layering.</description>
     </item>
   </channel>
 </rss>
