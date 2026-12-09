@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:10:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:04:09 +0000</lastBuildDate>
+    <item>
+      <title>Steel vs. Aluminium vs. Hybrid Crampons: Weight, Grip &amp; Wear (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/ultralight-crampons-steel-vs-aluminium-hybrid-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/ultralight-crampons-steel-vs-aluminium-hybrid-guide/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Steel vs. aluminium vs. hybrid crampons compared (Grivel G12, Petzl Vasak, BD Sabretooth, Petzl Irvis Hybrid, Blue Ice Harfang, Petzl Leopard) with gram weights, prices, rock wear and anti-balling plates.</description>
+    </item>
     <item>
       <title>Tokyo Trail Running Routes &amp; Races: Takao to Okutama (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/tokyo-trail-running-races-mt-takao-okutama-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/best-offline-gps-mapping-apps-mountaineering-japan-alps/</guid>
       <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
       <description>The 6 best offline mountain GPS and topographic mapping apps for Japan and the Alps (YAMAP, Geographica, swisstopo, Outdooractive Pro, Garmin Explore &amp; CalTopo), covering offline maps, slope angle shading, battery use and subscription fees.</description>
-    </item>
-    <item>
-      <title>Kilimanjaro vs. Aconcagua: Difficulty, Altitude &amp; Cost (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/kilimanjaro-vs-aconcagua-high-altitude-comparison/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/kilimanjaro-vs-aconcagua-high-altitude-comparison/</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Kilimanjaro vs Aconcagua compared: summit altitude (5,895m vs 6,961m), sleep camps, load carries, double boots, Viento Blanco winds, success rates, permit fees and gear requirements.</description>
     </item>
   </channel>
 </rss>
