@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:04:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:03:50 +0000</lastBuildDate>
+    <item>
+      <title>Climbing Mount Fuji Off-Season: Winter Ice, Road Gates &amp; Rules (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/climbing-mount-fuji-off-season-winter-spring-risks/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/climbing-mount-fuji-off-season-winter-spring-risks/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Why climbing Mount Fuji outside summer (Sep 11 to Jun 30) is a serious alpine risk: Road Act closures, 5th Station winter gates, blue ice, -40°C windchill and Tozan Todoke rules.</description>
+    </item>
     <item>
       <title>Steel vs. Aluminium vs. Hybrid Crampons: Weight, Grip &amp; Wear (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/ultralight-crampons-steel-vs-aluminium-hybrid-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/daisetsuzan-grand-traverse-hokkaido-trekking-guide/</guid>
       <pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
       <description>Daisetsuzan Grand Traverse trekking guide in Hokkaidō: Asahidake to Tomuraushi route stages (55–70 km), unmanned hut rules, portable toilet pack-out laws, Echinococcus water treatment, brown bear spray rentals and Ideyu-go bus logistics.</description>
-    </item>
-    <item>
-      <title>6 Best Offline Mountain GPS &amp; Topo Apps Compared (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/best-offline-gps-mapping-apps-mountaineering-japan-alps/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/best-offline-gps-mapping-apps-mountaineering-japan-alps/</guid>
-      <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
-      <description>The 6 best offline mountain GPS and topographic mapping apps for Japan and the Alps (YAMAP, Geographica, swisstopo, Outdooractive Pro, Garmin Explore &amp; CalTopo), covering offline maps, slope angle shading, battery use and subscription fees.</description>
     </item>
   </channel>
 </rss>
