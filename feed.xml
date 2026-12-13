@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:04:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:05:07 +0000</lastBuildDate>
+    <item>
+      <title>Kilimanjaro Routes Compared: Lemosho vs. Machame vs. Northern Circuit (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/tanzania-kilimanjaro-lemosho-vs-machame-route-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/tanzania-kilimanjaro-lemosho-vs-machame-route-guide/</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Kilimanjaro Lemosho vs. Machame vs. Northern Circuit compared: day counts, camp elevations, Lava Tower acclimatisation, Barranco Wall, Barafu vs. School Hut summit night and KINAPA fees.</description>
+    </item>
     <item>
       <title>Expedition Sleeping Bags: ISO 23537 Ratings, Hydrophobic Down &amp; VBLs (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/sleeping-bags-down-vs-synthetic-altitude-ratings/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/mountaineering-boots-guide-b1-b2-b3-double-boots/</guid>
       <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
       <description>Complete guide to B1, B2, B3 and double mountaineering boots (Scarpa, La Sportiva) and C1–C3 crampons (Petzl Irvis, Vasak, Lynx, Dart) with gram weights, prices and peak pairings for the Japanese Alps, Mont Blanc, Matterhorn and Aconcagua.</description>
-    </item>
-    <item>
-      <title>Tokyo: 6 Best Running Routes Without Traffic Lights &amp; Runner Stations (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/tokyo-best-running-routes-loops-without-traffic-lights/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/tokyo-best-running-routes-loops-without-traffic-lights/</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
-      <description>The 6 best running routes in Tokyo with zero traffic lights (Imperial Palace, Akasaka Palace, Komazawa Olympic Park, Yoyogi Park, Toyosu Gururi Park and Arakawa/Tamagawa rivers), plus verified yen prices for runner stations.</description>
     </item>
   </channel>
 </rss>
