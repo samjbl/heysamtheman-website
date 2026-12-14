@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:05:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:05:53 +0000</lastBuildDate>
+    <item>
+      <title>Yakushima Trekking Guide: Mt. Miyanoura, Jōmon Sugi, Huts &amp; Rain Gear (2026–2027)</title>
+      <link>https://heysamtheman.com/blog/yakushima-miyanoura-jomon-sugi-trekking-rain-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/yakushima-miyanoura-jomon-sugi-trekking-rain-guide/</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Yakushima trekking guide for Mt. Miyanoura (1,936 m) and Jōmon Sugi: Kagoshima jetfoil and flight fares, Arakawa shuttle bus rules, unmanned mountain huts, portable toilets and waterproofing.</description>
+    </item>
     <item>
       <title>Kilimanjaro Routes Compared: Lemosho vs. Machame vs. Northern Circuit (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/tanzania-kilimanjaro-lemosho-vs-machame-route-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/gr20-corsica-trekking-guide-north-to-south-stages/</guid>
       <pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
       <description>Complete Corsica GR20 hiking guide (Calenzana to Conca, 180 km, 12,000 m climb): North vs. South difficulty, Pointe des Éboulis high route, PNRC €20 refuge &amp; €12 bivouac rules, pack weight and transport.</description>
-    </item>
-    <item>
-      <title>Mountaineering Boots Explained (B1, B2, B3 &amp; Double Boots): Matching Crampons to Peaks (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/mountaineering-boots-guide-b1-b2-b3-double-boots/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/mountaineering-boots-guide-b1-b2-b3-double-boots/</guid>
-      <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Complete guide to B1, B2, B3 and double mountaineering boots (Scarpa, La Sportiva) and C1–C3 crampons (Petzl Irvis, Vasak, Lynx, Dart) with gram weights, prices and peak pairings for the Japanese Alps, Mont Blanc, Matterhorn and Aconcagua.</description>
     </item>
   </channel>
 </rss>
