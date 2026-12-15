@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:05:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:06:20 +0000</lastBuildDate>
+    <item>
+      <title>Garmin inReach vs. Smartphone Satellite SOS: Coverage, Battery &amp; Cost (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/satellite-messengers-garmin-inreach-vs-phone-sos/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/satellite-messengers-garmin-inreach-vs-phone-sos/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Garmin inReach Mini 2 and Messenger Plus vs iPhone and Pixel satellite SOS: Iridium vs Globalstar valley coverage, Japan regulatory limits, -20°C battery draw, SAR rescue insurance and monthly plan math.</description>
+    </item>
     <item>
       <title>Yakushima Trekking Guide: Mt. Miyanoura, Jōmon Sugi, Huts &amp; Rain Gear (2026–2027)</title>
       <link>https://heysamtheman.com/blog/yakushima-miyanoura-jomon-sugi-trekking-rain-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/cycling-japan-end-to-end-cape-soya-to-sata-guide/</guid>
       <pubDate>Sun, 22 Nov 2026 08:00:00 +0000</pubDate>
       <description>Practical guide to cycling Japan end to end (Cape Sata to Cape Soya): 2,700–3,500 km route options, May–June tsuyu rain strategy, JR Shinkansen rinkō bag rules, Kanmon Tunnel, Tsugaru ferries, Toyoko Inn bike storage and 2026 blue-ticket laws.</description>
-    </item>
-    <item>
-      <title>Hiking Corsica&#x27;s GR20: 7 Lessons, Huts, Costs &amp; Gear (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/gr20-corsica-trekking-guide-north-to-south-stages/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/gr20-corsica-trekking-guide-north-to-south-stages/</guid>
-      <pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Complete Corsica GR20 hiking guide (Calenzana to Conca, 180 km, 12,000 m climb): North vs. South difficulty, Pointe des Éboulis high route, PNRC €20 refuge &amp; €12 bivouac rules, pack weight and transport.</description>
     </item>
   </channel>
 </rss>
