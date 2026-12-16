@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:06:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:05:45 +0000</lastBuildDate>
+    <item>
+      <title>Mont Blanc Routes: Goûter vs. Trois Monts Traverse (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/mont-blanc-gouter-vs-trois-monts-route-comparison/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/mont-blanc-gouter-vs-trois-monts-route-comparison/</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Mont Blanc Goûter Route vs Trois Monts traverse compared: alpine grade (PD vs PD+/AD-), Grand Couloir rockfall vs Mont Maudit seracs, FFCAM Goûter/Tête Rousse (€127–€143) vs Cosmiques (€82) huts, lift costs and descent bailouts.</description>
+    </item>
     <item>
       <title>Garmin inReach vs. Smartphone Satellite SOS: Coverage, Battery &amp; Cost (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/satellite-messengers-garmin-inreach-vs-phone-sos/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/four-season-expedition-tents-alpine-wind-condensation/</guid>
       <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
       <description>Compare the best 4-season mountaineering tents (Hilleberg Nammatj 2 GT, Jannu, Samaya 2.0, BD Eldorado/Firstlight, Trango 2, TNF VE 25, MSR Remote 2) plus deadman snow anchors and condensation control.</description>
-    </item>
-    <item>
-      <title>Cycling Japan End to End (Cape Soya to Cape Sata): Route, Rinkō &amp; Logistics (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/cycling-japan-end-to-end-cape-soya-to-sata-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/cycling-japan-end-to-end-cape-soya-to-sata-guide/</guid>
-      <pubDate>Sun, 22 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Practical guide to cycling Japan end to end (Cape Sata to Cape Soya): 2,700–3,500 km route options, May–June tsuyu rain strategy, JR Shinkansen rinkō bag rules, Kanmon Tunnel, Tsugaru ferries, Toyoko Inn bike storage and 2026 blue-ticket laws.</description>
     </item>
   </channel>
 </rss>
