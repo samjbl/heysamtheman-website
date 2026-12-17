@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:05:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:03:51 +0000</lastBuildDate>
+    <item>
+      <title>Hakuba Backcountry Ski Touring: Happo, Tsugaike &amp; Cortina Guide (2026–2027)</title>
+      <link>https://heysamtheman.com/blog/hakuba-backcountry-ski-touring-happo-cortina-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/hakuba-backcountry-ski-touring-happo-cortina-guide/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Hakuba backcountry ski touring guide for 2026-2027: Happo-One Grat Quad gate, Tsugaike TSUGAPOW DBD armband, Cortina and Norikura tree rules, Tokyo to Nagano Shinkansen, Alpico bus fares and JAN avalanche bulletins.</description>
+    </item>
     <item>
       <title>Mont Blanc Routes: Goûter vs. Trois Monts Traverse (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/mont-blanc-gouter-vs-trois-monts-route-comparison/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/japanese-alps-mountain-huts-yamagoya-booking-etiquette/</guid>
       <pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
       <description>Practical guide to booking and staying in Japanese Alps mountain huts (yamagoya) around Kamikochi, Karasawa Cirque, Hotakadake and Yarigatake: yen prices, 1-month booking windows, 15:00 arrival rules, bento breakfasts and cash etiquette.</description>
-    </item>
-    <item>
-      <title>4-Season Mountaineering Tents: Tunnel vs. Geodesic Domes &amp; Storm Pitching (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/four-season-expedition-tents-alpine-wind-condensation/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/four-season-expedition-tents-alpine-wind-condensation/</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Compare the best 4-season mountaineering tents (Hilleberg Nammatj 2 GT, Jannu, Samaya 2.0, BD Eldorado/Firstlight, Trango 2, TNF VE 25, MSR Remote 2) plus deadman snow anchors and condensation control.</description>
     </item>
   </channel>
 </rss>
