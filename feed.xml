@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:03:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:04:28 +0000</lastBuildDate>
+    <item>
+      <title>Best Mountaineering Headlamps for Summit Night: Cold Batteries &amp; Lumens (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/head-torches-alpine-summit-night-cold-batteries-lumens/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/head-torches-alpine-summit-night-cold-batteries-lumens/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Guide to mountaineering head torches for summit night: regulated vs peak lumens, Petzl Swift RL and Nao RL vs Fenix HM65R-T V2.0 and Black Diamond Storm 500-R, lithium cold sag, and glove locks.</description>
+    </item>
     <item>
       <title>Hakuba Backcountry Ski Touring: Happo, Tsugaike &amp; Cortina Guide (2026–2027)</title>
       <link>https://heysamtheman.com/blog/hakuba-backcountry-ski-touring-happo-cortina-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/mount-siguniang-sichuan-climbing-dafeng-erfeng-guide/</guid>
       <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
       <description>Independent climbing logistics for Mount Siguniang Dafeng (5,025m) and Erfeng (5,276m): Chengdu to Rilong bus fares, Sichuan Mountaineering Association permits, Haizigou base camp distances, horse fees and seasons.</description>
-    </item>
-    <item>
-      <title>Japanese Alps Mountain Huts (Yamagoya): Booking, Cash Rules &amp; Ridge Guide</title>
-      <link>https://heysamtheman.com/blog/japanese-alps-mountain-huts-yamagoya-booking-etiquette/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/japanese-alps-mountain-huts-yamagoya-booking-etiquette/</guid>
-      <pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Practical guide to booking and staying in Japanese Alps mountain huts (yamagoya) around Kamikochi, Karasawa Cirque, Hotakadake and Yarigatake: yen prices, 1-month booking windows, 15:00 arrival rules, bento breakfasts and cash etiquette.</description>
     </item>
   </channel>
 </rss>
