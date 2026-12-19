@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:04:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:03:59 +0000</lastBuildDate>
+    <item>
+      <title>Aconcagua Routes: Horcones Normal vs. Vacas Valley Polish Traverse (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/aconcagua-normal-route-horcones-vs-vacas-valley-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/aconcagua-normal-route-horcones-vs-vacas-valley-guide/</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Aconcagua Horcones Normal Route vs Vacas Valley Polish Traverse compared: 2026-2027 Mendoza permits ($1,285 vs $1,585 USD), Plaza de Mulas vs Plaza Argentina, 60 kg mule rules, Nido de Cóndores, Cólera and Viento Blanco.</description>
+    </item>
     <item>
       <title>Best Mountaineering Headlamps for Summit Night: Cold Batteries &amp; Lumens (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/head-torches-alpine-summit-night-cold-batteries-lumens/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/flying-with-ski-touring-avalanche-airbag-crampons-iata/</guid>
       <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
       <description>Complete 2026–2027 guide to flying with an avalanche airbag, ice axes, crampons and power banks: IATA Table 2.3.A rules, Alpride E2 vs LiTRIC vs compressed gas in Japan (JAL/ANA/MLIT), TSA empty-cylinder rules, and the 2-unit MLIT power bank cap.</description>
-    </item>
-    <item>
-      <title>Mount Siguniang (Sichuan): Dafeng 5,025m &amp; Erfeng 5,276m Guide (2026–2027)</title>
-      <link>https://heysamtheman.com/blog/mount-siguniang-sichuan-climbing-dafeng-erfeng-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/mount-siguniang-sichuan-climbing-dafeng-erfeng-guide/</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Independent climbing logistics for Mount Siguniang Dafeng (5,025m) and Erfeng (5,276m): Chengdu to Rilong bus fares, Sichuan Mountaineering Association permits, Haizigou base camp distances, horse fees and seasons.</description>
     </item>
   </channel>
 </rss>
