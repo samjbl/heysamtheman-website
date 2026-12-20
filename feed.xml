@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:03:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:04:11 +0000</lastBuildDate>
+    <item>
+      <title>Kumano Kodo Nakahechi Hiking Guide: Stages, Ryokan &amp; Yunomine Onsen (2026–2027)</title>
+      <link>https://heysamtheman.com/blog/kumano-kodo-nakahechi-trail-hiking-ryokan-onsen-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/kumano-kodo-nakahechi-trail-hiking-ryokan-onsen-guide/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Kumano Kodo Nakahechi hiking guide: Takijiri-oji to Hongu Taisha stages, JR Kuroshio train to Kii-Tanabe, Kumano Travel 20-day ryokan booking rules, luggage shuttles and Yunomine Tsuboyu onsen.</description>
+    </item>
     <item>
       <title>Aconcagua Routes: Horcones Normal vs. Vacas Valley Polish Traverse (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/aconcagua-normal-route-horcones-vs-vacas-valley-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/training-for-4000m-6000m-peaks-with-full-time-city-job/</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
       <description>Practical mountaineering training plan for flat-city workers aiming at 4,000m–6,000m peaks: 80/20 Zone 2 volume, weighted box step-up pack progression, eccentric quad work, weekend vertical gain and tapering.</description>
-    </item>
-    <item>
-      <title>Flying with an Avalanche Airbag, Ice Axes &amp; Power Banks: IATA &amp; Japan Rules (2026–2027)</title>
-      <link>https://heysamtheman.com/blog/flying-with-ski-touring-avalanche-airbag-crampons-iata/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/flying-with-ski-touring-avalanche-airbag-crampons-iata/</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Complete 2026–2027 guide to flying with an avalanche airbag, ice axes, crampons and power banks: IATA Table 2.3.A rules, Alpride E2 vs LiTRIC vs compressed gas in Japan (JAL/ANA/MLIT), TSA empty-cylinder rules, and the 2-unit MLIT power bank cap.</description>
     </item>
   </channel>
 </rss>
