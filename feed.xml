@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:04:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:03:52 +0000</lastBuildDate>
+    <item>
+      <title>Trekking Poles for Alpine Scrambles &amp; Ski Touring: Aluminium vs. Carbon (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/trekking-poles-alpine-scrambling-carbon-vs-aluminium-locks/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/trekking-poles-alpine-scrambling-carbon-vs-aluminium-locks/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Guide to trekking and ski touring poles (Black Diamond Trail Cork, Alpine Carbon Cork, Pursuit FLZ, Distance Z, Traverse Pro, LEKI FX Carbon, Komperdell C3): 7075 aluminium vs carbon, lever locks vs twist locks, Z-pole packability and powder baskets.</description>
+    </item>
     <item>
       <title>Kumano Kodo Nakahechi Hiking Guide: Stages, Ryokan &amp; Yunomine Onsen (2026–2027)</title>
       <link>https://heysamtheman.com/blog/kumano-kodo-nakahechi-trail-hiking-ryokan-onsen-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/shikoku-88-temple-pilgrimage-ohenro-walking-guide/</guid>
       <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
       <description>Practical walking guide to Japan&#x27;s Shikoku 88-temple pilgrimage (O-Henro): 1,200 km stages across Tokushima, Kōchi, Ehime and Kagawa, ¥500 nōkyōchō fees, shukubō and minshuku rates, pack weight and best months.</description>
-    </item>
-    <item>
-      <title>How to Train for 4,000m–6,000m Peaks With a Full-Time City Job (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/training-for-4000m-6000m-peaks-with-full-time-city-job/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/training-for-4000m-6000m-peaks-with-full-time-city-job/</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Practical mountaineering training plan for flat-city workers aiming at 4,000m–6,000m peaks: 80/20 Zone 2 volume, weighted box step-up pack progression, eccentric quad work, weekend vertical gain and tapering.</description>
     </item>
   </channel>
 </rss>
