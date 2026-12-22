@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:03:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:04:03 +0000</lastBuildDate>
+    <item>
+      <title>Walker&#x27;s Haute Route (Chamonix to Zermatt): Stages, Passes &amp; Swiss Huts (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/chamonix-to-zermatt-walker-haute-route-huts-stages/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/chamonix-to-zermatt-walker-haute-route-huts-stages/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Practical guide to the Walker&#x27;s Haute Route (Chamonix to Zermatt): 12–14 day stages, Fenêtre d&#x27;Arpette vs Bovine, Pas de Chèvres vs Col de Riedmatten, Cabane de Moiry &amp; Mont Fort CHF prices, and Europaweg Täsch detour.</description>
+    </item>
     <item>
       <title>Trekking Poles for Alpine Scrambles &amp; Ski Touring: Aluminium vs. Carbon (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/trekking-poles-alpine-scrambling-carbon-vs-aluminium-locks/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/sub-zero-hydration-systems-insulated-bottles-vs-bladders/</guid>
       <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
       <description>Why hydration bladders freeze below -8°C on winter climbs, and the reliable 3-bottle mountaineering system: 1L HDPE Nalgene upside-down physics, Forty Below &amp; OR sleeves, 500ml vacuum thermos specs, and snow-melting fuel math.</description>
-    </item>
-    <item>
-      <title>Walking Japan&#x27;s Shikoku 88-Temple Pilgrimage (O-Henro): Stages, Cost &amp; Gear (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/shikoku-88-temple-pilgrimage-ohenro-walking-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/shikoku-88-temple-pilgrimage-ohenro-walking-guide/</guid>
-      <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Practical walking guide to Japan&#x27;s Shikoku 88-temple pilgrimage (O-Henro): 1,200 km stages across Tokushima, Kōchi, Ehime and Kagawa, ¥500 nōkyōchō fees, shukubō and minshuku rates, pack weight and best months.</description>
     </item>
   </channel>
 </rss>
