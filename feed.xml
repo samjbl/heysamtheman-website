@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:03:52 +0000</lastBuildDate>
+    <item>
+      <title>Tateyama &amp; Murodo Alpine Route (3,015m): Snow Walls, Huts &amp; Ski Guide (2026–2027)</title>
+      <link>https://heysamtheman.com/blog/mt-tateyama-murodo-spring-autumn-backcountry-hiking-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/mt-tateyama-murodo-spring-autumn-backcountry-hiking-guide/</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Practical guide to Mt. Tateyama and Murodo (2,450 m to 3,015 m) on the Tateyama Kurobe Alpine Route: Toyama vs. Shinano-Omachi fares, Raichosawa campsite, Murodo Sanso, Mikurigaike Onsen, Oyama vs. Tsurugidake, and ski touring rules.</description>
+    </item>
     <item>
       <title>Walker&#x27;s Haute Route (Chamonix to Zermatt): Stages, Passes &amp; Swiss Huts (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/chamonix-to-zermatt-walker-haute-route-huts-stages/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/wadi-rum-petra-jordan-desert-trekking-climbing-guide/</guid>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
       <description>Jordan desert trekking and scrambling guide covering Jebel Um Ad Dami (1,854m), Jebel Burdah rock bridge, Rakabat Canyon, the Little Petra to Monastery back trail, Jordan Pass pricing (70–80 JOD) and winter packing.</description>
-    </item>
-    <item>
-      <title>Sub-Zero Hydration: Why Bladders Freeze &amp; the 3-Bottle Winter System (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/sub-zero-hydration-systems-insulated-bottles-vs-bladders/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/sub-zero-hydration-systems-insulated-bottles-vs-bladders/</guid>
-      <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Why hydration bladders freeze below -8°C on winter climbs, and the reliable 3-bottle mountaineering system: 1L HDPE Nalgene upside-down physics, Forty Below &amp; OR sleeves, 500ml vacuum thermos specs, and snow-melting fuel math.</description>
     </item>
   </channel>
 </rss>
