@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 23 Dec 2026 23:03:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 23:04:15 +0000</lastBuildDate>
+    <item>
+      <title>3-Glove Mountaineering System: Liners, Leather &amp; Summit Mitts (Tested Guide)</title>
+      <link>https://heysamtheman.com/blog/mountaineering-gloves-three-pair-system-ice-ropes/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/mountaineering-gloves-three-pair-system-ice-ropes/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+      <description>The 3-glove mountaineering system explained: merino liners (27g), goat-leather fixed-rope gloves (Petzl Cordex, Hestra Ergo Grip, BD Soloist), Showa Temres 282-02, summit mitts and wrist leashes.</description>
+    </item>
     <item>
       <title>Tateyama &amp; Murodo Alpine Route (3,015m): Snow Walls, Huts &amp; Ski Guide (2026–2027)</title>
       <link>https://heysamtheman.com/blog/mt-tateyama-murodo-spring-autumn-backcountry-hiking-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/japan-winter-ski-bullet-train-resorts-from-tokyo/</guid>
       <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
       <description>The 6 best ski and sidecountry resorts near Tokyo by Shinkansen (Kagura, Tanigawadake Joch, Nozawa Onsen, Hakuba, Myoko Kogen &amp; GALA Yuzawa) with 2026–2027 JPY lift prices, bus links, gate rules and Ta-Q-Bin ski shipping.</description>
-    </item>
-    <item>
-      <title>Wadi Rum Scrambles &amp; Petra Back Door Route: Jordan Desert Trekking Guide (2026–2027)</title>
-      <link>https://heysamtheman.com/blog/wadi-rum-petra-jordan-desert-trekking-climbing-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/wadi-rum-petra-jordan-desert-trekking-climbing-guide/</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-      <description>Jordan desert trekking and scrambling guide covering Jebel Um Ad Dami (1,854m), Jebel Burdah rock bridge, Rakabat Canyon, the Little Petra to Monastery back trail, Jordan Pass pricing (70–80 JOD) and winter packing.</description>
     </item>
   </channel>
 </rss>
