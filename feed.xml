@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 24 Dec 2026 23:04:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:04:06 +0000</lastBuildDate>
+    <item>
+      <title>Dolomites Alta Via 1 &amp; First Via Ferrata: Rifugio Booking, Gear &amp; Storms (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/dolomites-alta-via-1-via-ferrata-hut-booking-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/dolomites-alta-via-1-via-ferrata-hut-booking-guide/</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Plan the Dolomites Alta Via 1 (Lago di Braies to La Pissa, 9–11 days) and optional via ferrata detours: CAI rifugio €75–€120 half-board rates, EN 958:2017 lanyard &amp; helmet rules, Bus 442 reservations and storm cut-offs.</description>
+    </item>
     <item>
       <title>3-Glove Mountaineering System: Liners, Leather &amp; Summit Mitts (Tested Guide)</title>
       <link>https://heysamtheman.com/blog/mountaineering-gloves-three-pair-system-ice-ropes/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/ultralight-alpine-hut-to-hut-packing-list-under-8kg/</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
       <description>Sub-8kg Alpine hut-to-hut mountaineering packing list for 4,000m glacier and ridge weeks in Chamonix and Valais: stripped 30-35L packs, 240g ice axe, hybrid crampons, crevasse rescue kit, mandatory SAC/FFCAM hut liner, cash rules and valley luggage storage.</description>
-    </item>
-    <item>
-      <title>Tokyo: 6 Best Ski &amp; Sidecountry Resorts by Shinkansen (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/japan-winter-ski-bullet-train-resorts-from-tokyo/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/japan-winter-ski-bullet-train-resorts-from-tokyo/</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-      <description>The 6 best ski and sidecountry resorts near Tokyo by Shinkansen (Kagura, Tanigawadake Joch, Nozawa Onsen, Hakuba, Myoko Kogen &amp; GALA Yuzawa) with 2026–2027 JPY lift prices, bus links, gate rules and Ta-Q-Bin ski shipping.</description>
     </item>
   </channel>
 </rss>
