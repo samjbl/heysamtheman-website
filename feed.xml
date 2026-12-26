@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:04:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:03:26 +0000</lastBuildDate>
+    <item>
+      <title>Cycling the Shimanami Kaido (Onomichi to Imabari): Rentals, Ferries &amp; Pacing (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/shimanami-kaido-cycling-onomichi-imabari-ferry-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/shimanami-kaido-cycling-onomichi-imabari-ferry-guide/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Ride the 70 km Shimanami Kaido between Onomichi and Imabari: compare 1-day vs. 2-day pacing, Giant Store (¥5,000+¥3,300) vs. municipal rentals (¥3,000–¥4,000), Fukuyama Shinkansen access, toll-free bridges and Setoda ferry bailouts.</description>
+    </item>
     <item>
       <title>Dolomites Alta Via 1 &amp; First Via Ferrata: Rifugio Booking, Gear &amp; Storms (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/dolomites-alta-via-1-via-ferrata-hut-booking-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/camino-de-santiago-via-podiensis-le-puy-route-guide/</guid>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
       <description>Practical route guide to the Via Podiensis (GR65) from Le Puy-en-Velay to Santiago de Compostela (~1,600 km): Lyon TER train access, €45–€60 French gîte demi-pension vs. Spanish albergues, Route Napoléon dates and foot care.</description>
-    </item>
-    <item>
-      <title>Sub-8kg Alpine Hut-to-Hut Packing List (4,000m Glacier &amp; Ridge Guide)</title>
-      <link>https://heysamtheman.com/blog/ultralight-alpine-hut-to-hut-packing-list-under-8kg/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/ultralight-alpine-hut-to-hut-packing-list-under-8kg/</guid>
-      <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Sub-8kg Alpine hut-to-hut mountaineering packing list for 4,000m glacier and ridge weeks in Chamonix and Valais: stripped 30-35L packs, 240g ice axe, hybrid crampons, crevasse rescue kit, mandatory SAC/FFCAM hut liner, cash rules and valley luggage storage.</description>
     </item>
   </channel>
 </rss>
