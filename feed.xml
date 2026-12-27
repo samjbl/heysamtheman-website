@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:03:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:03:51 +0000</lastBuildDate>
+    <item>
+      <title>220g Alpine &amp; Long-Trek First-Aid Kit: Leukotape, Blister Triage &amp; Altitude Meds (Tested Guide)</title>
+      <link>https://heysamtheman.com/blog/ultralight-first-aid-blister-altitude-kit-mountaineering/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/ultralight-first-aid-blister-altitude-kit-mountaineering/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Build a 220g alpine and long-trek first-aid kit: Leukotape P vs Compeed cold-weather traps, tincture of benzoin, Diamox 125mg vs ibuprofen, 108g SOL Emergency Bivvy and QuikClot gauze.</description>
+    </item>
     <item>
       <title>Cycling the Shimanami Kaido (Onomichi to Imabari): Rentals, Ferries &amp; Pacing (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/shimanami-kaido-cycling-onomichi-imabari-ferry-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/glacier-sunglasses-cat-3-vs-cat-4-photochromic-guide/</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
       <description>Category 4 glacier glasses vs. Cat 2-4 photochromic lenses above 3,500m: UV altitude math, 80% snow albedo, driving bans, side shields and 6 picks (Julbo Shield, Explorer 2.0, Smith Embark, Oakley Clifden, Vallon Heron &amp; Montbell Alpine).</description>
-    </item>
-    <item>
-      <title>Walking the Via Podiensis (GR65) from Le Puy-en-Velay to Santiago (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/camino-de-santiago-via-podiensis-le-puy-route-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/camino-de-santiago-via-podiensis-le-puy-route-guide/</guid>
-      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Practical route guide to the Via Podiensis (GR65) from Le Puy-en-Velay to Santiago de Compostela (~1,600 km): Lyon TER train access, €45–€60 French gîte demi-pension vs. Spanish albergues, Route Napoléon dates and foot care.</description>
     </item>
   </channel>
 </rss>
