@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:03:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 23:03:44 +0000</lastBuildDate>
+    <item>
+      <title>Climbing Jebel Toubkal (4,167m) in Winter: Imlil Guides, Refuges &amp; Crampons (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/toubkal-winter-atlas-mountains-morocco-crampons-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/toubkal-winter-atlas-mountains-morocco-crampons-guide/</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Plan a winter climb of Jebel Toubkal (4,167m) in Morocco: Marrakech to Imlil transfers, mandatory licensed guide checkpoints, Refuge du Toubkal (3,207m) winter rates, water rules and crampon gear.</description>
+    </item>
     <item>
       <title>220g Alpine &amp; Long-Trek First-Aid Kit: Leukotape, Blister Triage &amp; Altitude Meds (Tested Guide)</title>
       <link>https://heysamtheman.com/blog/ultralight-first-aid-blister-altitude-kit-mountaineering/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/traversee-du-jura-nordic-backcountry-ski-guide/</guid>
       <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
       <description>Practical guide to skiing France&#x27;s 185 km Grande Traversée du Jura (GTJ) from Villers-le-Lac to Giron: 5 to 8 day stages, Nordic pass EUR cost, waxless vs. skins, backpack weight, trains and gîtes.</description>
-    </item>
-    <item>
-      <title>Category 4 Glacier Glasses vs. Photochromic Lenses Above 3,500m (2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/glacier-sunglasses-cat-3-vs-cat-4-photochromic-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/glacier-sunglasses-cat-3-vs-cat-4-photochromic-guide/</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Category 4 glacier glasses vs. Cat 2-4 photochromic lenses above 3,500m: UV altitude math, 80% snow albedo, driving bans, side shields and 6 picks (Julbo Shield, Explorer 2.0, Smith Embark, Oakley Clifden, Vallon Heron &amp; Montbell Alpine).</description>
     </item>
   </channel>
 </rss>
