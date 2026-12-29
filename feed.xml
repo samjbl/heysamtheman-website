@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:03:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:05:16 +0000</lastBuildDate>
+    <item>
+      <title>Mt. Tsukuba (877m): Tokyo Day Hike by Tsukuba Express &amp; Onsen (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/mt-tsukuba-ibaraki-day-hike-tokyo-train-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/mt-tsukuba-ibaraki-day-hike-tokyo-train-guide/</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Plan a Mt. Tsukuba (877m) day hike from Tokyo via Tsukuba Express: Arukippu vs. Mt. Tsukuba Ticket pass math, Shirakumobashi boulder trail, twin peaks, cable car closure dates and day-trip onsen.</description>
+    </item>
     <item>
       <title>Climbing Jebel Toubkal (4,167m) in Winter: Imlil Guides, Refuges &amp; Crampons (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/toubkal-winter-atlas-mountains-morocco-crampons-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/kamikochi-karasawa-hotaka-ridge-hiking-guide/</guid>
       <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
       <description>Complete hiking guide from Kamikochi to Karasawa Cirque and Mt. Oku-Hotaka (3,190 m) in Japan&#x27;s Northern Alps: Shinjuku and Matsumoto buses, Sawando shuttle fares, Karasawa Hutte and Hotakadake Sanso bookings, tent fees and chain routes.</description>
-    </item>
-    <item>
-      <title>Skiing the Grande Traversée du Jura (GTJ): Route, Cost, Skis &amp; Gîtes (2026-2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/traversee-du-jura-nordic-backcountry-ski-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/traversee-du-jura-nordic-backcountry-ski-guide/</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Practical guide to skiing France&#x27;s 185 km Grande Traversée du Jura (GTJ) from Villers-le-Lac to Giron: 5 to 8 day stages, Nordic pass EUR cost, waxless vs. skins, backpack weight, trains and gîtes.</description>
     </item>
   </channel>
 </rss>
