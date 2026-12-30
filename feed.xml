@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:05:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:02:37 +0000</lastBuildDate>
+    <item>
+      <title>Alpine &amp; Ski-Mountaineering Harnesses: 100g Webbing vs. Padded Ice (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/alpine-climbing-harnesses-ultralight-vs-padded-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/alpine-climbing-harnesses-ultralight-vs-padded-guide/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Ultralight alpine and ski-mountaineering harnesses compared (Blue Ice Choucas Light, Petzl Fly, Blue Ice Choucas Pro, Black Diamond Couloir, Petzl Altitude, Petzl Tour and Petzl Corax) with gram weights, prices, ice-clipper slots and tie-in wear.</description>
+    </item>
     <item>
       <title>Mt. Tsukuba (877m): Tokyo Day Hike by Tsukuba Express &amp; Onsen (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/mt-tsukuba-ibaraki-day-hike-tokyo-train-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/</guid>
       <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
       <description>Avalanche safety kit guide for ski touring in Japan and the Alps: comparing Mammut Barryvox 2/S2, Ortovox Diract Voice, BCA Tracker 4 and Arva Neo BT Pro beacons, UIAA 156 metal shovels, 240 vs 300 cm probe lengths, and the 20/50 phone rule.</description>
-    </item>
-    <item>
-      <title>Kamikochi to Karasawa &amp; Hotaka: Northern Japan Alps Route, Buses &amp; Huts (Tested Guide)</title>
-      <link>https://heysamtheman.com/blog/kamikochi-karasawa-hotaka-ridge-hiking-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/kamikochi-karasawa-hotaka-ridge-hiking-guide/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Complete hiking guide from Kamikochi to Karasawa Cirque and Mt. Oku-Hotaka (3,190 m) in Japan&#x27;s Northern Alps: Shinjuku and Matsumoto buses, Sawando shuttle fares, Karasawa Hutte and Hotakadake Sanso bookings, tent fees and chain routes.</description>
     </item>
   </channel>
 </rss>
