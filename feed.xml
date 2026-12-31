@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:02:44 +0000</lastBuildDate>
+    <item>
+      <title>Walking the Tour du Mont Blanc (170 km): Stages, Refuges &amp; Pack Weight (2026–2027 Guide)</title>
+      <link>https://heysamtheman.com/blog/tour-du-mont-blanc-tmb-stages-refuges-pack-weight/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/tour-du-mont-blanc-tmb-stages-refuges-pack-weight/</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <description>Complete Tour du Mont Blanc (TMB) planning guide: 10–11 stages from Les Houches (170 km, 10,000 m ascent), montourdumontblanc October booking windows, Col des Fours &amp; Fenêtre d&#x27;Arpette variants, bivouac rules in France/Italy/Switzerland, and luggage transfer catches.</description>
+    </item>
     <item>
       <title>Alpine &amp; Ski-Mountaineering Harnesses: 100g Webbing vs. Padded Ice (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/alpine-climbing-harnesses-ultralight-vs-padded-guide/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/weissmies-ussers-barrhorn-first-4000m-alps-guide/</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
       <description>Route, cable car, SAC hut and guide fee breakdown for Üssers Barrhorn (3,610 m), Weissmies (4,017 m via Hohsaas), Breithorn West Summit and the Breithorn Traverse (4,164 m) in Valais, Switzerland.</description>
-    </item>
-    <item>
-      <title>Avalanche Safety Kit Guide: 3-Antenna Beacons, Metal Shovels &amp; Probes (2027)</title>
-      <link>https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/avalanche-transceiver-shovel-probe-ski-touring-kit/</guid>
-      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Avalanche safety kit guide for ski touring in Japan and the Alps: comparing Mammut Barryvox 2/S2, Ortovox Diract Voice, BCA Tracker 4 and Arva Neo BT Pro beacons, UIAA 156 metal shovels, 240 vs 300 cm probe lengths, and the 20/50 phone rule.</description>
     </item>
   </channel>
 </rss>
