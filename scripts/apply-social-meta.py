@@ -32,7 +32,7 @@ PAGES = {
    "about", "Sam in a down hood, frost on his face, high on a mountain"),
  "links.html": ("website",
    "Links",
-   "All of Sam's links in one place &mdash; Instagram, YouTube, the website and more.",
+   "Always outdoors. Day job at Google. All my links in one place: website, YouTube, guides and how to partner.",
    "links", "Sam in a down hood, frost on his face, high on a mountain"),
  "blog.html": ("website",
    "Field notes",
