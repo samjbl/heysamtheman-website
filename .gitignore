@@ -34,3 +34,6 @@ design-explore/
 # Reference copies only; the deployed code lives in Google Apps Script.
 # Kept out of the repo so GitHub Pages never serves them.
 _private/
+
+__pycache__/
+*.pyc
