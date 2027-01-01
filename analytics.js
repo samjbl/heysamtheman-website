@@ -84,12 +84,15 @@
     toSheet(name, data);
   }
 
-  /* "/" and "/index.html" are the same page; normalise so the reports
-     don't split one page across two rows. */
+  /* "/" and "/index.html" are the same page, and GitHub Pages also serves
+     root pages without ".html" (e.g. "/links" from Instagram's bio link).
+     Normalise so Umami does not split one page across two rows. */
   var page = (function () {
     var p = location.pathname;
     if (p === '' || p === '/' || p.slice(-1) === '/') return 'index.html';
-    return p.slice(p.lastIndexOf('/') + 1);
+    var name = p.slice(p.lastIndexOf('/') + 1);
+    if (p.indexOf('/', 1) === -1 && name.indexOf('.') === -1) name += '.html';
+    return name;
   })();
 
   var isFieldNote = page.indexOf('blog-') === 0;

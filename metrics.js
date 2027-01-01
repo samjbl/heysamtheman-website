@@ -22,8 +22,8 @@
    "all time" — the site did once, over a number that was itself a
    90-day reading, and the mislabel is what made it wrong.
 
-   Source: Instagram app → Professional dashboard → Insights, 90 days,
-   read 20 Sep 2026.
+   Source: Instagram Graph API v27.0 (3 contiguous 30-day windows,
+   2026-10-03 to 2027-01-01 UTC) & live profile, read 01 Jan 2027.
    ════════════════════════════════════════════════════════════════════ */
 
 window.SAM_METRICS = {
@@ -33,62 +33,66 @@ window.SAM_METRICS = {
   values: {
 
     /* shown on index.html and partner.html */
-    views       : 6279623,
-    interactions: 449359,
-    followers   : 9867,
-    posts       : 181,
+    views       : 5065243,
+    interactions: 288416,
+    followers   : 13433,
+    posts       : 211,
 
-    /* kept for reference — not displayed as a tile */
-    reelViews    : 6100000,  // Reels are 6.1M of the 6.28M
-    reached      : 3282249,  // unique viewers
-    profileVisits: 72729,
-    netFollowers : 5872      // +147.0% over the window
+    /* kept for reference — not displayed as a tile.
+       Note: Graph API v27 caps deduplicated `reach` at 30-day windows
+       (867,062 / 1,029,544 / 733,346), so 90-day unique reach is not
+       summed here; `reached` holds the latest 30-day unique reach only. */
+    reelViews    : 4880559,  // Reels are 4.88M (96.4%) of the 5.07M
+    reached      : 733346,   // latest 30-day unique viewers (2026-12-02 to 2027-01-01)
+    profileViews : 58126,    // 90-day profile visits
+    netFollowers : 3287      // 4,570 follows - 1,283 unfollows over 90 days
 
   },
 
   /* The rounded, cross-platform line in the HERO — not the stat tiles.
      The tiles below print `values`, exact and Instagram-only. This is
      the marketing line at the top of the page, rounded DOWN so every
-     figure is a floor: Instagram alone already clears 6M views and
-     400K interactions over 90 days. Followers is the one number that
-     leans on YouTube and Facebook, which have no figures in this file
-     yet — Instagram on its own is 9,867. */
+     figure is a floor: Instagram alone clears 5M views, 280K interactions
+     (219K likes + 46K shares + 14K saves + 3.7K comments) over 90 days,
+     and 13,433 followers. */
   hero: {
-    views    : '6M+',
-    likes    : '400K',
-    followers: '10,000'
+    views    : '5M+',
+    likes    : '280K+',
+    followers: '13,400+'
   },
 
-  /* The headline number under the reels — best single Reel in the window. */
-  topReel: 3200000,
+  /* Top single Reel (lifetime views, Dc4YskjK6tQ, Matterhorn 4,400 m
+     descent, posted 4 Sep 2026; 3,903,496 reach, 353,522 interactions). */
+  topReel: 4939760,
 
   /* Audience dashboard on index.html. Percentages are NUMBERS, not
      strings — index.html draws the bars from them, so a change here
      changes the chart. Age stays in age order (an ordered scale reads
      wrong sorted by size); countries are ranked.
-     Source: Instagram app → Professional dashboard → Insights, 90 days,
-     read 20 Sep 2026.
-     Held back deliberately, not rendered: 98.0% of views come from
-     non-followers, and 13–17 is 0.6% of the audience. */
+     Source: Instagram Graph API v27.0 follower_demographics (last_90_days,
+     n = 13,358 followers with demographic data), read 01 Jan 2027.
+     Gender excludes 2,587 unspecified (5,204 F / 5,567 M = 10,771 known),
+     matching the Instagram app. Held back deliberately, not rendered:
+     97.3% of 90-day views come from non-followers, and 13–17 is 0.7%. */
   audience: {
     gender: [
-      { k:'Women', v:47.4 },
-      { k:'Men',   v:52.6 }
+      { k:'Women', v:48.3 },
+      { k:'Men',   v:51.7 }
     ],
     age: [
-      { k:'18–24', v:7.0  },
-      { k:'25–34', v:34.1 },
-      { k:'35–44', v:34.1 },
-      { k:'45–54', v:13.9 },
-      { k:'55–64', v:6.9  },
-      { k:'65+',   v:3.5  }
+      { k:'18–24', v:7.3  },
+      { k:'25–34', v:33.5 },
+      { k:'35–44', v:31.7 },
+      { k:'45–54', v:14.1 },
+      { k:'55–64', v:8.0  },
+      { k:'65+',   v:4.8  }
     ],
     countries: [
-      { k:'United States',  v:11.2 },
-      { k:'India',          v:9.3  },
-      { k:'United Kingdom', v:8.5  },
-      { k:'Philippines',    v:7.1  },
-      { k:'Germany',        v:6.4  }
+      { k:'United States',  v:14.1 },
+      { k:'India',          v:9.2  },
+      { k:'United Kingdom', v:8.6  },
+      { k:'Germany',        v:5.7  },
+      { k:'Philippines',    v:5.3  }
     ]
   }
 

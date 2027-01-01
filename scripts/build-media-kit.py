@@ -34,15 +34,19 @@ def parse_metrics(src: str) -> dict:
 
     read_m = re.search(r"read\s+(\d+\s+[A-Za-z]+\s+\d{4})", src)
     period_m = re.search(r"period\s*:\s*['\"]([^'\"]+)['\"]", src)
+    hero_f_m = re.search(r"hero\s*:\s*\{[^}]*followers\s*:\s*['\"]([^'\"]+)['\"]", src, re.S)
+    followers = num("followers", 13433)
     return {
         "period": period_m.group(1) if period_m else "Last 90 days",
         "read_date": read_m.group(1) if read_m else date.today().strftime("%d %b %Y"),
-        "views": num("views", 6279623),
-        "interactions": num("interactions", 449359),
-        "followers": num("followers", 9867),
-        "posts": num("posts", 181),
-        "reached": num("reached", 3282249),
-        "top_reel": num("topReel", 3200000),
+        "views": num("views", 5065243),
+        "interactions": num("interactions", 288416),
+        "followers": followers,
+        "hero_followers": hero_f_m.group(1) if hero_f_m else f"{(followers // 100) * 100:,}+",
+        "posts": num("posts", 211),
+        "reel_views": num("reelViews", 4880559),
+        "profile_views": num("profileViews", 58126),
+        "top_reel": num("topReel", 4939760),
         "gender": pairs("gender"),
         "age": pairs("age"),
         "countries": pairs("countries"),
@@ -78,6 +82,7 @@ def build() -> None:
     m = parse_metrics(METRICS_JS)
     root_uri = ROOT.as_uri()
     age_25_44 = sum(v for k, v in m["age"] if k in ("25–34", "35–44", "25-34", "35-44"))
+    age_25_54 = sum(v for k, v in m["age"] if k in ("25–34", "35–44", "45–54", "25-34", "35-44", "45-54"))
 
     html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -473,7 +478,7 @@ h1, h2, h3 {{
       <div class="stat-card">
         <div class="stat-n">{fmt_compact(m['views'])}</div>
         <div class="stat-k">Views ({m['period'].lower()})</div>
-        <div class="stat-s">{m['views']:,} exact &middot; {fmt_compact(m['reached'])} unique accounts</div>
+        <div class="stat-s">{m['views']:,} exact &middot; {fmt_compact(m['reel_views'])} Reel views</div>
       </div>
       <div class="stat-card">
         <div class="stat-n">{fmt_compact(m['interactions'])}</div>
@@ -483,11 +488,11 @@ h1, h2, h3 {{
       <div class="stat-card">
         <div class="stat-n">{fmt_compact(m['top_reel'])}</div>
         <div class="stat-k">Top single Reel</div>
-        <div class="stat-s">Matterhorn 4,400&nbsp;m descent</div>
+        <div class="stat-s">Matterhorn 4,400&nbsp;m descent (lifetime)</div>
       </div>
       <div class="stat-card">
-        <div class="stat-n">10,000+</div>
-        <div class="stat-k">Cross-platform followers</div>
+        <div class="stat-n">{m['hero_followers']}</div>
+        <div class="stat-k">Instagram followers</div>
         <div class="stat-s">{m['followers']:,} on Instagram &middot; {m['posts']} posts</div>
       </div>
     </div>
@@ -506,7 +511,7 @@ h1, h2, h3 {{
         {bars_html(m['gender'])}
         <div style="margin-top:4mm;padding-top:3mm;border-top:1px solid rgba(150,175,240,0.14);font-size:7.5pt;color:#98a3ba;line-height:1.42">
           <b style="color:#e3e7f1;display:block;margin-bottom:0.8mm">Why brands convert</b>
-          Core audience sits squarely in prime outdoor &amp; travel purchasing age (25&ndash;54: 82%), drawn by real route reporting rather than studio lifestyle shoots.
+          Core audience sits squarely in prime outdoor &amp; travel purchasing age (25&ndash;54: {age_25_54:.0f}%), drawn by real route reporting rather than studio lifestyle shoots.
         </div>
       </div>
     </div>
@@ -605,7 +610,7 @@ h1, h2, h3 {{
       <div class="deliv-grid">
         <div>
           <b>1. Short-Form Video</b>
-          <span>High-retention 9:16 Reels filmed on the mountain (proven format up to 3.2M organic views on a single alpine clip).</span>
+          <span>High-retention 9:16 Reels filmed on the mountain (proven format up to {fmt_compact(m['top_reel'])} organic views on a single alpine clip).</span>
         </div>
         <div>
           <b>2. Licensed Stills</b>
@@ -647,7 +652,7 @@ h1, h2, h3 {{
   </div>
 
   <div class="foot">
-    <span>© 2026 Sam 🌋 Wild Adventures &middot; Metrics verified {m['read_date']}</span>
+    <span>© {date.today().year} Sam 🌋 Wild Adventures &middot; Metrics verified {m['read_date']}</span>
     <span>Personal expedition &amp; creator portfolio &mdash; all partnerships are independent of my employer &middot; Page 2 / 2</span>
   </div>
 </section>

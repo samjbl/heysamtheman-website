@@ -301,7 +301,7 @@
      ──────────────────────────────────────────────────────────────── */
   /* `place` is kept for reference only — the cards print the caption alone. */
   var REELS = [
-    {kind:'reel', id:'Dc4YskjK6tQ', n:'3.2M',  unit:'views',
+    {kind:'reel', id:'Dc4YskjK6tQ', n:'4.9M',  unit:'views',
      cap:'The climb down from 4,400\u00a0m on the Matterhorn'},
     {kind:'post', img:'post-fuji', n:'165', unit:'likes',
      cap:'Skiing Mount Fuji in May', place:'Mount Fuji, Japan'},
