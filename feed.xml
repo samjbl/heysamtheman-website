@@ -6,7 +6,14 @@
     <atom:link href="https://heysamtheman.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical Japan outdoor guides, cold-weather mountaineering gear roundups, mountain route guides, and expedition field notes.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:02:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:03:28 +0000</lastBuildDate>
+    <item>
+      <title>Central Hokkaidō Powder Belt: Asahidake, Furano &amp; Kamui Ski Guide (2026–2027)</title>
+      <link>https://heysamtheman.com/blog/furano-asahidake-central-hokkaido-powder-ski-guide/</link>
+      <guid isPermaLink="true">https://heysamtheman.com/blog/furano-asahidake-central-hokkaido-powder-ski-guide/</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
+      <description>Complete 2026-2027 Central Hokkaido Powder Belt ski guide covering Asahidake Ropeway (¥3,000), Furano (¥9,000 + gate rules), Kamui Ski Links (¥5,300), Kurodake, Tomamu and Asahikawa buses.</description>
+    </item>
     <item>
       <title>Walking the Tour du Mont Blanc (170 km): Stages, Refuges &amp; Pack Weight (2026–2027 Guide)</title>
       <link>https://heysamtheman.com/blog/tour-du-mont-blanc-tmb-stages-refuges-pack-weight/</link>
@@ -174,13 +181,6 @@
       <guid isPermaLink="true">https://heysamtheman.com/blog/tokyo-trail-running-races-mt-takao-okutama-guide/</guid>
       <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
       <description>Tokyo trail running routes and race calendar from Mt. Takao to Okutama: Jinba-Takao ridge, Minami-Takao Seven Peaks, Mitake-Hinode, Ome-Takamizu, Hasetsune 30K and the 71.5 km Hasetsune Cup.</description>
-    </item>
-    <item>
-      <title>First 4,000m Alpine Peaks: Weissmies vs. Üssers Barrhorn &amp; Breithorn (2026–2027 Guide)</title>
-      <link>https://heysamtheman.com/blog/weissmies-ussers-barrhorn-first-4000m-alps-guide/</link>
-      <guid isPermaLink="true">https://heysamtheman.com/blog/weissmies-ussers-barrhorn-first-4000m-alps-guide/</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
-      <description>Route, cable car, SAC hut and guide fee breakdown for Üssers Barrhorn (3,610 m), Weissmies (4,017 m via Hohsaas), Breithorn West Summit and the Breithorn Traverse (4,164 m) in Valais, Switzerland.</description>
     </item>
   </channel>
 </rss>
